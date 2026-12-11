@@ -266,12 +266,11 @@
     } else {
         NSString *typeString = (_type == RMClassDumpProperties) ? @"Property" : @"iVar";
         NSString *message = [NSString stringWithFormat:@"%@ is nil",typeString];
-        UIAlertView *alertView = [[UIAlertView alloc] initWithTitle:@"nil"
-                                                            message:message
-                                                           delegate:nil
-                                                  cancelButtonTitle:@"OK"
-                                                  otherButtonTitles:nil, nil];
-        [alertView show];
+        UIAlertController *alert = [UIAlertController alertControllerWithTitle:@"nil"
+                                                                       message:message
+                                                                preferredStyle:UIAlertControllerStyleAlert];
+        [alert addAction:[UIAlertAction actionWithTitle:@"OK" style:UIAlertActionStyleCancel handler:nil]];
+        [self presentViewController:alert animated:YES completion:nil];
     }
     
     

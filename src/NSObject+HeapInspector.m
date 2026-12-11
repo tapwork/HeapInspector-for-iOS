@@ -71,7 +71,7 @@ static inline CFStringRef createCFString(const char *cStr)
     return CFStringCreateWithCString(NULL, cStr, kCFStringEncodingUTF8);
 }
 
-static inline void* createBacktrace()
+static inline void* createBacktrace(void)
 {
     CFMutableArrayRef stack = CFArrayCreateMutable(NULL, 0, &kCFTypeArrayCallBacks);
     void *frames[1024];
@@ -164,7 +164,7 @@ static inline void removeRecordsForObject(void *obj)
     isInsideRecorder = wasInsideRecorder;
 }
 
-static inline void cleanup()
+static inline void cleanup(void)
 {
     os_unfair_lock_lock(&backtraceDictLock);
     CFMutableDictionaryRef recorded = backtraceDict;

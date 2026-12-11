@@ -32,8 +32,8 @@ static HINSPDebug *twDebug = nil;
         [NSObject startSwizzle];
         [[self class] recordBacktraces:YES];
 
-        CGRect rect = [UIScreen mainScreen].bounds;
-        HINSPDebugWindow *window = [[HINSPDebugWindow alloc] initWithFrame:rect];
+        // Sized as soon as it belongs to a scene, see attachWindowToScene:
+        HINSPDebugWindow *window = [[HINSPDebugWindow alloc] initWithFrame:CGRectZero];
         window.windowLevel = UIWindowLevelStatusBar + 50;
         [window setHidden:NO];
         [window.recordButton addTarget:self
@@ -99,10 +99,14 @@ static HINSPDebug *twDebug = nil;
 
 - (void)attachWindowToScene:(UIWindowScene *)scene
 {
-    if (!scene || _window.windowScene) {
+    // An app without a scene manifest gets its windows attached by UIKit
+    scene = _window.windowScene ?: scene;
+    if (!scene) {
         return;
     }
-    _window.windowScene = scene;
+    if (!_window.windowScene) {
+        _window.windowScene = scene;
+    }
     _window.frame = scene.coordinateSpace.bounds;
     [_window setHidden:NO];
 }

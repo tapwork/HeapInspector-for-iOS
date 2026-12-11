@@ -89,7 +89,7 @@
     searchBar.delegate = self;
     self.tableView.tableHeaderView = searchBar;
     
-    _loadingSpinner = [[UIActivityIndicatorView alloc] initWithActivityIndicatorStyle:UIActivityIndicatorViewStyleGray];
+    _loadingSpinner = [[UIActivityIndicatorView alloc] initWithActivityIndicatorStyle:UIActivityIndicatorViewStyleMedium];
     [_loadingSpinner hidesWhenStopped];
     _loadingSpinner.frame = CGRectMake(11, 11, 20, 20);
     [self.tableView.tableHeaderView addSubview:_loadingSpinner];
@@ -167,7 +167,7 @@
         dispatch_async(dispatch_get_main_queue(), ^{
             self.dataSource = [serps copy];
             [self.tableView reloadData];
-            [_loadingSpinner stopAnimating];
+            [self->_loadingSpinner stopAnimating];
         });
     });
 }
