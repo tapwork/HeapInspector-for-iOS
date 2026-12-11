@@ -110,8 +110,15 @@ static const CGFloat kHeaderViewHeight = 70;
 {
     NSMutableArray *dataSource = [self.dataSourceUnfiltered mutableCopy];
     dispatch_async(dispatch_get_global_queue(DISPATCH_QUEUE_PRIORITY_DEFAULT, 0), ^{
-        NSPredicate *predicate = [NSPredicate predicateWithFormat:@"type contains[cd] %@ OR last_frame contains[cd] %@",
-                                  searchText,searchText];
+        // By the kind of reference or the name of the calling function. The frame itself is an address.
+        NSPredicate *predicate = [NSPredicate predicateWithBlock:^BOOL(NSDictionary *item, NSDictionary *bindings) {
+            if (searchText.length == 0) {
+                return YES;
+            }
+            NSString *symbol = [NSObject symbolForPointerValue:item[@"last_frame"]];
+            return [item[@"type"] localizedCaseInsensitiveContainsString:searchText] ||
+                   (symbol && [symbol localizedCaseInsensitiveContainsString:searchText]);
+        }];
         [dataSource filterUsingPredicate:predicate];
         dispatch_async(dispatch_get_main_queue(), ^{
             self.dataSource = dataSource;
@@ -126,8 +133,9 @@ static const CGFloat kHeaderViewHeight = 70;
 {
     NSMutableArray *symbols = [NSMutableArray array];
     for (NSValue *pointerValue in pointers) {
+        // An optimized build has no names for its own functions: show the address then
         NSString *symbol = [NSObject symbolForPointerValue:pointerValue];
-        [symbols addObject:symbol];
+        [symbols addObject:symbol ?: [NSString stringWithFormat:@"0x%llx", [(NSNumber *)pointerValue unsignedLongLongValue]]];
     }
     return symbols;
 }

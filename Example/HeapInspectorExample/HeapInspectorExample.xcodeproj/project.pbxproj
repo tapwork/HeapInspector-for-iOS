@@ -36,7 +36,6 @@
 		DA9FCA5F1A13D0A4009E8326 /* IMG_0656.JPG in Resources */ = {isa = PBXBuildFile; fileRef = DA9FCA5A1A13D0A4009E8326 /* IMG_0656.JPG */; };
 		DA9FCA621A13D106009E8326 /* RMGalleryCollectionViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = DA9FCA611A13D106009E8326 /* RMGalleryCollectionViewCell.m */; };
 		DABCA51719A5339300331B1B /* RMRootViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DABCA51619A5339300331B1B /* RMRootViewController.m */; };
-		DABCA51819A5339300331B1B /* RMRootViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DABCA51619A5339300331B1B /* RMRootViewController.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -473,7 +472,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				DABCA51819A5339300331B1B /* RMRootViewController.m in Sources */,
 				DA29C56319A530C400FFF7D5 /* HeapInspectorTests.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
