@@ -11,8 +11,8 @@ EXTERNAL SOURCES:
     :path: "../../HeapInspector.podspec"
 
 SPEC CHECKSUMS:
-  HeapInspector: 121979cf97b186616ddfcd5ec0f61db631556c7b
+  HeapInspector: 85fb6b224544bb90268359d8ca0c23fab2c6eadc
 
-PODFILE CHECKSUM: c006ee0ab3fccf26d4afd814a15d15ce0680ec06
+PODFILE CHECKSUM: 5a25a2f0129fe0dfb75a210cbcdd3891eeccdd77
 
-COCOAPODS: 1.2.0
+COCOAPODS: 1.16.2

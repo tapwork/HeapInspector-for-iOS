@@ -11,7 +11,7 @@ Pod::Spec.new do |s|
     :git => 'https://github.com/tapwork/HeapInspector.git',
     :tag => s.version.to_s
   }
-  s.ios.deployment_target = '8.0'
+  s.ios.deployment_target = '15.0'
   s.source_files = 'src/**.{h,m}'
   non_arc_files = 'src/NSObject+HeapInspector.{h,m}'
   s.exclude_files = non_arc_files

@@ -19,19 +19,17 @@
         [HINSPDebug addClassPrefixesToRecord:@[@"RM"]];
     }
 
-    RMRootViewController *rootViewController = [[RMRootViewController alloc] init];
-    UINavigationController *navController = [[UINavigationController alloc]
-                                             initWithRootViewController:rootViewController];
-    
-    
-    self.window = [[UIWindow alloc] initWithFrame:[[UIScreen mainScreen] bounds]];
-    // Override point for customization after application launch.
-    self.window.backgroundColor = [UIColor whiteColor];
-    self.window.rootViewController = navController;
-    
-    [self.window makeKeyAndVisible];
-    
     return YES;
+}
+
+- (UISceneConfiguration *)application:(UIApplication *)application
+configurationForConnectingSceneSession:(UISceneSession *)connectingSceneSession
+                              options:(UISceneConnectionOptions *)options
+{
+    UISceneConfiguration *configuration = [[UISceneConfiguration alloc] initWithName:@"Default"
+                                                                         sessionRole:connectingSceneSession.role];
+    configuration.delegateClass = [RMSceneDelegate class];
+    return configuration;
 }
 
 - (void)applicationWillResignActive:(UIApplication *)application
@@ -64,6 +62,26 @@
 + (BOOL)isRunningTests
 {
     return ([NSProcessInfo processInfo].environment[@"XCInjectBundle"]);
+}
+
+@end
+
+@implementation RMSceneDelegate
+
+- (void)scene:(UIScene *)scene willConnectToSession:(UISceneSession *)session options:(UISceneConnectionOptions *)connectionOptions
+{
+    if (![scene isKindOfClass:[UIWindowScene class]]) {
+        return;
+    }
+    RMRootViewController *rootViewController = [[RMRootViewController alloc] init];
+    UINavigationController *navController = [[UINavigationController alloc]
+                                             initWithRootViewController:rootViewController];
+
+    self.window = [[UIWindow alloc] initWithWindowScene:(UIWindowScene *)scene];
+    self.window.backgroundColor = [UIColor whiteColor];
+    self.window.rootViewController = navController;
+
+    [self.window makeKeyAndVisible];
 }
 
 @end

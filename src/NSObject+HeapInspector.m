@@ -5,11 +5,12 @@
 //  Copyright (c) 2014 tapwork. All rights reserved.
 //
 #import <UIKit/UIKit.h>
-#import <libkern/OSAtomic.h>
+#import <os/lock.h>
 #import <pthread.h>
 #import <Foundation/Foundation.h>
 #import "NSObject+HeapInspector.h"
 #import <objc/runtime.h>
+#import <objc/message.h>
 #include <execinfo.h>
 #include <dlfcn.h>
 #include <unistd.h>
@@ -18,8 +19,11 @@ static NSCache *kPointerSymbolCache = nil;
 static bool kRecordBacktrace = false;
 static CFMutableDictionaryRef backtraceDict = NULL;
 static CFMutableSetRef ignoreObjectsForRecord = NULL;
-static OSSpinLock backtraceDictLock;
-static OSSpinLock ignoreObjectRecordingDictLock;
+static os_unfair_lock backtraceDictLock = OS_UNFAIR_LOCK_INIT;
+static os_unfair_lock ignoreObjectRecordingDictLock = OS_UNFAIR_LOCK_INIT;
+// Set while this thread works on the recorder's own containers. The retain/release/dealloc
+// hooks that fire for those containers must not record: os_unfair_lock is not recursive.
+static __thread bool isInsideRecorder = false;
 static bool isRecording;
 static CFArrayRef recordClassPrefixes = NULL;
 static inline void recordAndRegisterIfPossible(id obj, char *name);
@@ -38,11 +42,23 @@ static inline void SwizzleInstanceMethod(Class c, SEL origSEL, SEL newSEL)
     }
 }
 
+// Swizzling a method the class only inherits would exchange it with the hook of the superclass:
+// both hooks then call each other forever.
+static inline void SwizzleInstanceMethodIfOverridden(Class c, SEL origSEL, SEL newSEL)
+{
+    Method method = class_getInstanceMethod(c, origSEL);
+    if (method && method != class_getInstanceMethod(class_getSuperclass(c), origSEL)) {
+        SwizzleInstanceMethod(c, origSEL, newSEL);
+    }
+}
+
 static inline void SwizzleClassMethod(Class c, SEL origSEL, SEL newSEL)
 {
     Method origMethod = class_getClassMethod(c, origSEL);
     Method newMethod = class_getClassMethod(c, newSEL);
-    
+    // Class methods live in the meta class
+    c = object_getClass(c);
+
     if (class_addMethod(c, origSEL, method_getImplementation(newMethod), method_getTypeEncoding(origMethod))) {
         class_replaceMethod(c, newSEL, method_getImplementation(origMethod), method_getTypeEncoding(newMethod));
     } else {
@@ -60,7 +76,7 @@ static inline void* createBacktrace()
     CFMutableArrayRef stack = CFArrayCreateMutable(NULL, 0, &kCFTypeArrayCallBacks);
     void *frames[1024];
     int bt_size;
-    bt_size = backtrace(frames, sizeof(frames));
+    bt_size = backtrace(frames, sizeof(frames) / sizeof(frames[0]));
     for (int i = 4; i < bt_size; i++) {
         void *pointer = frames[i];
         if (pointer) {
@@ -75,58 +91,93 @@ static inline void* createBacktrace()
 
 static inline void registerBacktraceForObject(void *obj, char *type)
 {
-    if (!kRecordBacktrace) {
+    if (!kRecordBacktrace || isInsideRecorder) {
         return;
     }
+    isInsideRecorder = true;
 
-    OSSpinLockLock(&backtraceDictLock);
-
-    char key[255];
-    sprintf(key,"%p",obj);
-    CFStringRef cfKey = createCFString(key);
+    // Build the entry before taking the lock
     CFStringRef cfType = createCFString(type);
-    if (!backtraceDict) {
-        backtraceDict = CFDictionaryCreateMutable(NULL,
-                                                  0,
-                                                  &kCFTypeDictionaryKeyCallBacks,
-                                                  &kCFTypeDictionaryValueCallBacks);
-    }
-    CFMutableArrayRef storedHistory = (CFMutableArrayRef)CFDictionaryGetValue(backtraceDict, cfKey);
-    CFMutableArrayRef history = NULL;
-    if (!storedHistory) {
-        history = CFArrayCreateMutable(NULL, 0, &kCFTypeArrayCallBacks);
-    } else {
-        history = CFArrayCreateMutableCopy(NULL, CFArrayGetCount(storedHistory), storedHistory);
-    }
     CFMutableDictionaryRef item = CFDictionaryCreateMutable(NULL,
                                                             0,
                                                             &kCFTypeDictionaryKeyCallBacks,
                                                             &kCFTypeDictionaryValueCallBacks);
     CFDictionarySetValue(item, CFSTR("type"), cfType);
+    CFRelease(cfType);
     CFArrayRef backtraceStack = createBacktrace();
     if (CFArrayGetCount(backtraceStack) > 0) {
         CFDictionarySetValue(item, CFSTR("last_frame"), CFArrayGetValueAtIndex(backtraceStack, 0));
         CFDictionarySetValue(item, CFSTR("all_frames"), backtraceStack);
     }
     CFRelease(backtraceStack);
+
+    os_unfair_lock_lock(&backtraceDictLock);
+    if (!backtraceDict) {
+        // Keyed by the object's address: not retained, removed in dealloc
+        backtraceDict = CFDictionaryCreateMutable(NULL,
+                                                  0,
+                                                  NULL,
+                                                  &kCFTypeDictionaryValueCallBacks);
+    }
+    CFMutableArrayRef history = (CFMutableArrayRef)CFDictionaryGetValue(backtraceDict, obj);
+    if (!history) {
+        history = CFArrayCreateMutable(NULL, 0, &kCFTypeArrayCallBacks);
+        CFDictionarySetValue(backtraceDict, obj, history);
+        CFRelease(history);
+    }
     CFArrayAppendValue(history, item);
+    os_unfair_lock_unlock(&backtraceDictLock);
 
     CFRelease(item);
-    CFDictionarySetValue(backtraceDict, cfKey, history);
-    CFRelease(history);
-    CFRelease(cfKey);
-    CFRelease(cfType);
-    OSSpinLockUnlock(&backtraceDictLock);
+    isInsideRecorder = false;
+}
+
+// Forgets everything recorded for the address of a dying object,
+// so that the next object at the same address starts with an empty history.
+static inline void removeRecordsForObject(void *obj)
+{
+    // Core Foundation retains and releases through the hooked methods as well
+    bool wasInsideRecorder = isInsideRecorder;
+    isInsideRecorder = true;
+
+    CFTypeRef history = NULL;
+    os_unfair_lock_lock(&backtraceDictLock);
+    if (backtraceDict) {
+        history = CFDictionaryGetValue(backtraceDict, obj);
+        if (history) {
+            CFRetain(history);
+            CFDictionaryRemoveValue(backtraceDict, obj);
+        }
+    }
+    os_unfair_lock_unlock(&backtraceDictLock);
+
+    os_unfair_lock_lock(&ignoreObjectRecordingDictLock);
+    if (ignoreObjectsForRecord) {
+        CFSetRemoveValue(ignoreObjectsForRecord, obj);
+    }
+    os_unfair_lock_unlock(&ignoreObjectRecordingDictLock);
+
+    if (history) {
+        // Released outside the lock: the frames in it die here and come back into this function
+        CFRelease(history);
+    }
+    isInsideRecorder = wasInsideRecorder;
 }
 
 static inline void cleanup()
 {
-    OSSpinLockLock(&backtraceDictLock);
-    if (backtraceDict) {
-        CFDictionaryRemoveAllValues(backtraceDict);
+    os_unfair_lock_lock(&backtraceDictLock);
+    CFMutableDictionaryRef recorded = backtraceDict;
+    backtraceDict = NULL;
+    os_unfair_lock_unlock(&backtraceDictLock);
+
+    if (recorded) {
+        bool wasInsideRecorder = isInsideRecorder;
+        isInsideRecorder = true;
+        CFRelease(recorded);
+        isInsideRecorder = wasInsideRecorder;
     }
     [kPointerSymbolCache removeAllObjects];
-    OSSpinLockUnlock(&backtraceDictLock);
 }
 
 bool canRecordObject(id obj)
@@ -143,16 +194,16 @@ bool canRecordObject(id obj)
     }
     
     bool canRecord = true;
-    CFStringRef className = createCFString(class_getName(cls));
-    if (!className) {
-        return false;
-    }
-    
-    if (CFStringCompare(className, CFSTR("NSAutoreleasePool"), kCFCompareBackwards) == kCFCompareEqualTo) {
+    const char *name = class_getName(cls);
+    if (!name || strcmp(name, "NSAutoreleasePool") == 0) {
         return false;
     }
 
     if (recordClassPrefixes) {
+        CFStringRef className = createCFString(name);
+        if (!className) {
+            return false;
+        }
         for (int i = 0; i < CFArrayGetCount(recordClassPrefixes); i++) {
             CFStringRef prefix = CFArrayGetValueAtIndex(recordClassPrefixes, i);
             canRecord = CFStringHasPrefix(className, prefix);
@@ -160,6 +211,7 @@ bool canRecordObject(id obj)
                 break;
             }
         }
+        CFRelease(className);
     }
 
     return canRecord;
@@ -167,43 +219,61 @@ bool canRecordObject(id obj)
 
 static inline void recordAndRegisterIfPossible(id obj, char *name)
 {
-    if (isRecording && canRecordObject(obj)) {
+    if (isRecording && !isInsideRecorder && canRecordObject(obj)) {
         registerBacktraceForObject(obj, name);
     }
 }
 
 static inline bool isObjectIgnoringRecord(id obj)
 {
-    OSSpinLockLock(&ignoreObjectRecordingDictLock);
+    os_unfair_lock_lock(&ignoreObjectRecordingDictLock);
     bool ignore = false;
     if (obj && ignoreObjectsForRecord) {
         ignore = CFSetContainsValue(ignoreObjectsForRecord, obj);
     }
     
-    OSSpinLockUnlock(&ignoreObjectRecordingDictLock);
+    os_unfair_lock_unlock(&ignoreObjectRecordingDictLock);
 
     return ignore;
 }
 
 static inline void setObjectIgnoringRecord(id obj)
 {
-    OSSpinLockLock(&ignoreObjectRecordingDictLock);
+    os_unfair_lock_lock(&ignoreObjectRecordingDictLock);
 
     if (!ignoreObjectsForRecord) {
         ignoreObjectsForRecord = CFSetCreateMutable(NULL, 0, NULL);
     }
     CFSetAddValue(ignoreObjectsForRecord, obj);
     
-    OSSpinLockUnlock(&ignoreObjectRecordingDictLock);
+    os_unfair_lock_unlock(&ignoreObjectRecordingDictLock);
 }
 
 #pragma mark - Overriding ARC
+
+// The compiler turns a plain retain/release message into a call of objc_retain()/objc_release(),
+// the very functions we replace here: they would call themselves forever.
+// So these go through objc_msgSend by hand.
+static inline id messageRetain(id value)
+{
+    return ((id (*)(id, SEL))objc_msgSend)(value, @selector(retain));
+}
+
+static inline void messageRelease(id value)
+{
+    ((void (*)(id, SEL))objc_msgSend)(value, @selector(release));
+}
+
+static inline id messageAutorelease(id value)
+{
+    return ((id (*)(id, SEL))objc_msgSend)(value, @selector(autorelease));
+}
 
 // SEE more http://clang.llvm.org/docs/AutomaticReferenceCounting.html
 // or http://clang.llvm.org/doxygen/structclang_1_1CodeGen_1_1ARCEntrypoints.html
 id objc_retain(id value)
 {
-    [value retain];
+    messageRetain(value);
     
     return value;
 }
@@ -213,10 +283,10 @@ id objc_storeStrong(id *object, id value)
     if (value) {
         recordAndRegisterIfPossible(value,"storeStrong");
     }
-    value = [value retain];
+    value = messageRetain(value);
     id oldValue = *object;
     *object = value;
-    [oldValue release];
+    messageRelease(oldValue);
     return value;
 }
 
@@ -230,7 +300,7 @@ id objc_retainBlock(id value)
 
 id objc_release(id value)
 {
-    [value release];
+    messageRelease(value);
     
     return value;
 }
@@ -240,8 +310,8 @@ id objc_retainAutorelease(id value)
     if (value) {
         recordAndRegisterIfPossible(value,"retainAutorelease");
     }
-    [value retain];
-    [value autorelease];
+    messageRetain(value);
+    messageAutorelease(value);
     
     return value;
 }
@@ -252,7 +322,7 @@ id objc_retainAutorelease(id value)
 
 + (id)tw_alloc
 {
-    bool canRec = (isRecording && canRecordObject(self));
+    bool canRec = (isRecording && !isInsideRecorder && canRecordObject(self));
     id obj = [self tw_alloc];
     if (canRec) {
         registerBacktraceForObject(obj, "alloc");
@@ -263,7 +333,7 @@ id objc_retainAutorelease(id value)
 
 - (void)tw_dealloc
 {
-    recordAndRegisterIfPossible(self,"dealloc");
+    removeRecordsForObject(self);
     [self tw_dealloc];
 }
 
@@ -321,8 +391,14 @@ id objc_retainAutorelease(id value)
 
 + (void)endSnapshot
 {
-    ignoreObjectsForRecord = nil;
     isRecording = false;
+    os_unfair_lock_lock(&ignoreObjectRecordingDictLock);
+    CFMutableSetRef ignored = ignoreObjectsForRecord;
+    ignoreObjectsForRecord = NULL;
+    os_unfair_lock_unlock(&ignoreObjectRecordingDictLock);
+    if (ignored) {
+        CFRelease(ignored);
+    }
 }
 
 + (BOOL)isSnapshotRecording
@@ -337,19 +413,24 @@ id objc_retainAutorelease(id value)
 
 + (NSArray *)referenceHistoryForObject:(id)obj
 {
-    NSArray *history = nil;
-    OSSpinLockLock(&backtraceDictLock);
-    if (obj && backtraceDict) {
-        char key[255];
-        sprintf(key,"%p",(void *)obj);
-        CFStringRef cfKey = createCFString(key);
-        CFArrayRef cfHistory = CFDictionaryGetValue(backtraceDict, cfKey);
-        history = (__bridge NSArray*)cfHistory;
-        CFRelease(cfKey);
+    if (!obj) {
+        return nil;
     }
-    OSSpinLockUnlock(&backtraceDictLock);
+    // A copy: the recorder keeps appending to the stored history on any thread
+    CFArrayRef history = NULL;
+    bool wasInsideRecorder = isInsideRecorder;
+    isInsideRecorder = true;
+    os_unfair_lock_lock(&backtraceDictLock);
+    if (backtraceDict) {
+        CFArrayRef storedHistory = CFDictionaryGetValue(backtraceDict, obj);
+        if (storedHistory) {
+            history = CFArrayCreateCopy(NULL, storedHistory);
+        }
+    }
+    os_unfair_lock_unlock(&backtraceDictLock);
+    isInsideRecorder = wasInsideRecorder;
 
-    return history;
+    return [(NSArray *)history autorelease];
 }
 
 + (NSString *)symbolForPointerValue:(NSValue *)pointerValue
@@ -384,10 +465,12 @@ id objc_retainAutorelease(id value)
         SwizzleInstanceMethod([self class], NSSelectorFromString(@"retain"), @selector(tw_retain));
         SwizzleInstanceMethod(self, NSSelectorFromString(@"release"), @selector(tw_release));
         
-        SwizzleInstanceMethod([UIView class], NSSelectorFromString(@"retain"), @selector(tw_retain));
-        SwizzleInstanceMethod([UIView class], NSSelectorFromString(@"release"), @selector(tw_release));
-        SwizzleInstanceMethod([UIViewController class], NSSelectorFromString(@"retain"), @selector(tw_retain));
-        SwizzleInstanceMethod([UIViewController class], NSSelectorFromString(@"release"), @selector(tw_release));
+        // Old UIKit versions bring their own retain/release for these two.
+        // Where they only inherit NSObject's, the hooks above already cover them.
+        SwizzleInstanceMethodIfOverridden([UIView class], NSSelectorFromString(@"retain"), NSSelectorFromString(@"tw_viewRetain"));
+        SwizzleInstanceMethodIfOverridden([UIView class], NSSelectorFromString(@"release"), NSSelectorFromString(@"tw_viewRelease"));
+        SwizzleInstanceMethodIfOverridden([UIViewController class], NSSelectorFromString(@"retain"), NSSelectorFromString(@"tw_viewControllerRetain"));
+        SwizzleInstanceMethodIfOverridden([UIViewController class], NSSelectorFromString(@"release"), NSSelectorFromString(@"tw_viewControllerRelease"));
     });
 }
 
@@ -396,37 +479,37 @@ id objc_retainAutorelease(id value)
 #pragma mark - UIResponder categories & Swizzling
 
 //
-// Weird that we have to swizzle UIView and UIViewController explictly
-// UIResponder runs without any special handling
+// Own selectors per class: a tw_retain here would shadow the one of NSObject,
+// and NSObject's hook would end up calling this one instead of the original.
 //
 @implementation UIView (HeapInspector)
 
-- (id)tw_retain
+- (id)tw_viewRetain
 {
     recordAndRegisterIfPossible(self,"retain");
-    return [self tw_retain];
+    return [self tw_viewRetain];
 }
 
-- (oneway void)tw_release
+- (oneway void)tw_viewRelease
 {
     recordAndRegisterIfPossible(self,"release");
-    [self tw_release];
+    [self tw_viewRelease];
 }
 
 @end
 
 @implementation UIViewController (HeapInspector)
 
-- (id)tw_retain
+- (id)tw_viewControllerRetain
 {
     recordAndRegisterIfPossible(self,"retain");
-    return [self tw_retain];
+    return [self tw_viewControllerRetain];
 }
 
-- (oneway void)tw_release
+- (oneway void)tw_viewControllerRelease
 {
     recordAndRegisterIfPossible(self,"release");
-    [self tw_release];
+    [self tw_viewControllerRelease];
 }
 
 @end

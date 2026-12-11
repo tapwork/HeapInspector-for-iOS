@@ -10,6 +10,10 @@
 
 @interface RMOAppDelegate : UIResponder <UIApplicationDelegate>
 
+@end
+
+@interface RMSceneDelegate : UIResponder <UIWindowSceneDelegate>
+
 @property (strong, nonatomic) UIWindow *window;
 
 @end

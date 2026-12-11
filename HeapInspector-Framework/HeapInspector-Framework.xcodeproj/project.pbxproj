@@ -33,7 +33,7 @@
 		DAF6DE781E38B11500AC53B9 /* HINSPTableViewController.h in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE5E1E38B11500AC53B9 /* HINSPTableViewController.h */; };
 		DAF6DE791E38B11500AC53B9 /* HINSPTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE5F1E38B11500AC53B9 /* HINSPTableViewController.m */; };
 		DAF6DE7A1E38B11500AC53B9 /* NSObject+HeapInspector.h in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE601E38B11500AC53B9 /* NSObject+HeapInspector.h */; };
-		DAF6DE7B1E38B11500AC53B9 /* NSObject+HeapInspector.m in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE611E38B11500AC53B9 /* NSObject+HeapInspector.m */; };
+		DAF6DE7B1E38B11500AC53B9 /* NSObject+HeapInspector.m in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE611E38B11500AC53B9 /* NSObject+HeapInspector.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -282,7 +282,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
@@ -329,7 +329,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
 				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
