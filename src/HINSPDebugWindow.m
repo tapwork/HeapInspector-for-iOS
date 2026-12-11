@@ -73,7 +73,7 @@ static const CGFloat kContentViewY = 80.0f;
     if (_contentView.frame.size.width == 0.0) {
         contentViewRect.origin.y = kContentViewY;
     }
-    contentViewRect.size.width = [UIScreen mainScreen].bounds.size.width;
+    contentViewRect.size.width = self.bounds.size.width;
     contentViewRect.size.height = kContentViewHeight;
     _contentView.frame = contentViewRect;
     
@@ -132,7 +132,7 @@ static const CGFloat kContentViewY = 80.0f;
         // Reset the translation of the recognizer.
         [panGesture setTranslation:CGPointZero inView:self];
         if (newCenter.y > selfHeight &&
-            newCenter.y < [UIScreen mainScreen].bounds.size.height - selfHeight) {
+            newCenter.y < self.bounds.size.height - selfHeight) {
                     _contentView.center = newCenter;
         }
     }

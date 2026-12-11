@@ -13,7 +13,7 @@
 #import <malloc/malloc.h>
 #import <mach/mach.h>
 #import <objc/runtime.h>
-#import <NSObject+HeapInspector.h>
+#import "HINSPRecorder.h"
 
 static CFMutableSetRef classesLoadedInRuntime = NULL;
 static NSSet *heapShotOfLivingObjects = nil;
@@ -55,7 +55,7 @@ static inline void range_callback(task_t task,
 #endif
         if (tryClass &&
             CFSetContainsValue(classesLoadedInRuntime, (__bridge const void *)(tryClass)) &&
-            canRecordObject((__bridge id)object)) {
+            HINSPRecorderCanRecordObject(object)) {
             enumeratorBlock((__bridge id)object, &stop);
             if (stop) {
                 break;

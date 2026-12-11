@@ -3,14 +3,12 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 46;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		1D5CA156120880897407AC95 /* Pods_HeapInspectorExample.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CD89C0B7471B0385F75B32F0 /* Pods_HeapInspectorExample.framework */; };
-		25275C0186F7BB9894A1A3F1 /* Pods_SwiftExample.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EC6AB60C0B3318AF872BF6DA /* Pods_SwiftExample.framework */; };
-		337782B5E56511765525D00C /* Pods_HeapInspectorExampleTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9DE756B6980C9689E46FB323 /* Pods_HeapInspectorExampleTests.framework */; };
-		92600F59D7E5983D2AB23F9D /* Pods_SwiftExampleTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 25ECF7C2C567897CB5630358 /* Pods_SwiftExampleTests.framework */; };
+		27A70DCE46A719B230561FE4 /* HeapInspector in Frameworks */ = {isa = PBXBuildFile; productRef = C8FE83C6864A784DF2044C50 /* HeapInspector */; };
+		B568AAFC296B46F596060529 /* HeapInspector in Frameworks */ = {isa = PBXBuildFile; productRef = 206D257E8FA7B6B4B3B7DA18 /* HeapInspector */; };
 		DA0008621BA99ACD00475D2B /* LaunchScreen.xib in Resources */ = {isa = PBXBuildFile; fileRef = DA0008611BA99ACD00475D2B /* LaunchScreen.xib */; };
 		DA2200271C900A1C00D1931A /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA9909351C9000C100F70573 /* ViewController.swift */; };
 		DA29C53E19A530C400FFF7D5 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DA29C53D19A530C400FFF7D5 /* Foundation.framework */; };
@@ -38,7 +36,6 @@
 		DA9FCA5F1A13D0A4009E8326 /* IMG_0656.JPG in Resources */ = {isa = PBXBuildFile; fileRef = DA9FCA5A1A13D0A4009E8326 /* IMG_0656.JPG */; };
 		DA9FCA621A13D106009E8326 /* RMGalleryCollectionViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = DA9FCA611A13D106009E8326 /* RMGalleryCollectionViewCell.m */; };
 		DABCA51719A5339300331B1B /* RMRootViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DABCA51619A5339300331B1B /* RMRootViewController.m */; };
-		DABCA51819A5339300331B1B /* RMRootViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DABCA51619A5339300331B1B /* RMRootViewController.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -87,16 +84,6 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		0A3CE25D83F6A95B5ECBC724 /* Pods-SwiftExampleTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SwiftExampleTests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-SwiftExampleTests/Pods-SwiftExampleTests.debug.xcconfig"; sourceTree = "<group>"; };
-		1EB344B8B7409E1D6BE7AC1C /* Pods-HeapInspectorExampleTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-HeapInspectorExampleTests.release.xcconfig"; path = "Pods/Target Support Files/Pods-HeapInspectorExampleTests/Pods-HeapInspectorExampleTests.release.xcconfig"; sourceTree = "<group>"; };
-		25ECF7C2C567897CB5630358 /* Pods_SwiftExampleTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SwiftExampleTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		32651E258CBC275093836D38 /* Pods-HeapInspectorExampleTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-HeapInspectorExampleTests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-HeapInspectorExampleTests/Pods-HeapInspectorExampleTests.debug.xcconfig"; sourceTree = "<group>"; };
-		362EAE44AB0DC9D4ED16E077 /* Pods-SwiftExample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SwiftExample.release.xcconfig"; path = "Pods/Target Support Files/Pods-SwiftExample/Pods-SwiftExample.release.xcconfig"; sourceTree = "<group>"; };
-		4E6B339048E977DAC844CEC4 /* Pods-SwiftExampleTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SwiftExampleTests.release.xcconfig"; path = "Pods/Target Support Files/Pods-SwiftExampleTests/Pods-SwiftExampleTests.release.xcconfig"; sourceTree = "<group>"; };
-		917BE58982E5C319A74BF84E /* Pods-HeapInspectorExample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-HeapInspectorExample.release.xcconfig"; path = "Pods/Target Support Files/Pods-HeapInspectorExample/Pods-HeapInspectorExample.release.xcconfig"; sourceTree = "<group>"; };
-		9DE756B6980C9689E46FB323 /* Pods_HeapInspectorExampleTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_HeapInspectorExampleTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		AF4F4D85D18EA0690E9C2128 /* Pods-SwiftExample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SwiftExample.debug.xcconfig"; path = "Pods/Target Support Files/Pods-SwiftExample/Pods-SwiftExample.debug.xcconfig"; sourceTree = "<group>"; };
-		CD89C0B7471B0385F75B32F0 /* Pods_HeapInspectorExample.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_HeapInspectorExample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		DA0008611BA99ACD00475D2B /* LaunchScreen.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LaunchScreen.xib; sourceTree = "<group>"; };
 		DA29C53A19A530C400FFF7D5 /* HeapInspectorExample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HeapInspectorExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		DA29C53D19A530C400FFF7D5 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
@@ -113,7 +100,7 @@
 		DA29C55619A530C400FFF7D5 /* XCTest.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = XCTest.framework; path = Library/Frameworks/XCTest.framework; sourceTree = DEVELOPER_DIR; };
 		DA29C55E19A530C400FFF7D5 /* HeapInspectorExampleTests-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "HeapInspectorExampleTests-Info.plist"; sourceTree = "<group>"; };
 		DA29C56019A530C400FFF7D5 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
-		DA29C56219A530C400FFF7D5 /* HeapInspectorTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = HeapInspectorTests.m; sourceTree = "<group>"; };
+		DA29C56219A530C400FFF7D5 /* HeapInspectorTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = HeapInspectorTests.m; path = ../../../Tests/HeapInspectorTests/HeapInspectorTests.m; sourceTree = "<group>"; };
 		DA9909171C9000B200F70573 /* SwiftExample.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = SwiftExample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		DA9909191C9000B200F70573 /* SwiftExample.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SwiftExample.h; sourceTree = "<group>"; };
 		DA99091B1C9000B200F70573 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -131,8 +118,6 @@
 		DA9FCA611A13D106009E8326 /* RMGalleryCollectionViewCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RMGalleryCollectionViewCell.m; sourceTree = "<group>"; };
 		DABCA51519A5339300331B1B /* RMRootViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RMRootViewController.h; sourceTree = "<group>"; };
 		DABCA51619A5339300331B1B /* RMRootViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RMRootViewController.m; sourceTree = "<group>"; };
-		EC6AB60C0B3318AF872BF6DA /* Pods_SwiftExample.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SwiftExample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		F4E3D1F1D6D0A53E4723C80D /* Pods-HeapInspectorExample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-HeapInspectorExample.debug.xcconfig"; path = "Pods/Target Support Files/Pods-HeapInspectorExample/Pods-HeapInspectorExample.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -144,7 +129,7 @@
 				DA29C54219A530C400FFF7D5 /* UIKit.framework in Frameworks */,
 				DA29C53E19A530C400FFF7D5 /* Foundation.framework in Frameworks */,
 				DA99092C1C9000B200F70573 /* SwiftExample.framework in Frameworks */,
-				1D5CA156120880897407AC95 /* Pods_HeapInspectorExample.framework in Frameworks */,
+				27A70DCE46A719B230561FE4 /* HeapInspector in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -155,7 +140,6 @@
 				DA29C55719A530C400FFF7D5 /* XCTest.framework in Frameworks */,
 				DA29C55919A530C400FFF7D5 /* UIKit.framework in Frameworks */,
 				DA29C55819A530C400FFF7D5 /* Foundation.framework in Frameworks */,
-				337782B5E56511765525D00C /* Pods_HeapInspectorExampleTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -163,7 +147,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				25275C0186F7BB9894A1A3F1 /* Pods_SwiftExample.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -172,28 +155,13 @@
 			buildActionMask = 2147483647;
 			files = (
 				DA9909211C9000B200F70573 /* SwiftExample.framework in Frameworks */,
-				92600F59D7E5983D2AB23F9D /* Pods_SwiftExampleTests.framework in Frameworks */,
+				B568AAFC296B46F596060529 /* HeapInspector in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		0CADF1D50C8FACC6B984DDCB /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				F4E3D1F1D6D0A53E4723C80D /* Pods-HeapInspectorExample.debug.xcconfig */,
-				917BE58982E5C319A74BF84E /* Pods-HeapInspectorExample.release.xcconfig */,
-				32651E258CBC275093836D38 /* Pods-HeapInspectorExampleTests.debug.xcconfig */,
-				1EB344B8B7409E1D6BE7AC1C /* Pods-HeapInspectorExampleTests.release.xcconfig */,
-				AF4F4D85D18EA0690E9C2128 /* Pods-SwiftExample.debug.xcconfig */,
-				362EAE44AB0DC9D4ED16E077 /* Pods-SwiftExample.release.xcconfig */,
-				0A3CE25D83F6A95B5ECBC724 /* Pods-SwiftExampleTests.debug.xcconfig */,
-				4E6B339048E977DAC844CEC4 /* Pods-SwiftExampleTests.release.xcconfig */,
-			);
-			name = Pods;
-			sourceTree = "<group>";
-		};
 		DA29C53119A530C400FFF7D5 = {
 			isa = PBXGroup;
 			children = (
@@ -203,7 +171,6 @@
 				DA9909261C9000B200F70573 /* SwiftExampleTests */,
 				DA29C53C19A530C400FFF7D5 /* Frameworks */,
 				DA29C53B19A530C400FFF7D5 /* Products */,
-				0CADF1D50C8FACC6B984DDCB /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -225,10 +192,6 @@
 				DA29C53F19A530C400FFF7D5 /* CoreGraphics.framework */,
 				DA29C54119A530C400FFF7D5 /* UIKit.framework */,
 				DA29C55619A530C400FFF7D5 /* XCTest.framework */,
-				CD89C0B7471B0385F75B32F0 /* Pods_HeapInspectorExample.framework */,
-				9DE756B6980C9689E46FB323 /* Pods_HeapInspectorExampleTests.framework */,
-				EC6AB60C0B3318AF872BF6DA /* Pods_SwiftExample.framework */,
-				25ECF7C2C567897CB5630358 /* Pods_SwiftExampleTests.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -329,13 +292,10 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = DA29C56619A530C400FFF7D5 /* Build configuration list for PBXNativeTarget "HeapInspectorExample" */;
 			buildPhases = (
-				707CF2D8E2BEA34650A96A14 /* [CP] Check Pods Manifest.lock */,
 				DA29C53619A530C400FFF7D5 /* Sources */,
 				DA29C53719A530C400FFF7D5 /* Frameworks */,
 				DA29C53819A530C400FFF7D5 /* Resources */,
 				DA9909331C9000B200F70573 /* Embed Frameworks */,
-				BD819B57956DFA17CF112F0A /* [CP] Embed Pods Frameworks */,
-				344357C330D483C6A5A460B3 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -343,6 +303,9 @@
 				DA99092B1C9000B200F70573 /* PBXTargetDependency */,
 			);
 			name = HeapInspectorExample;
+			packageProductDependencies = (
+				C8FE83C6864A784DF2044C50 /* HeapInspector */,
+			);
 			productName = HeapInspectorExample;
 			productReference = DA29C53A19A530C400FFF7D5 /* HeapInspectorExample.app */;
 			productType = "com.apple.product-type.application";
@@ -351,12 +314,9 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = DA29C56919A530C400FFF7D5 /* Build configuration list for PBXNativeTarget "HeapInspectorExampleTests" */;
 			buildPhases = (
-				4C1B8165F9FAF79564C92B4F /* [CP] Check Pods Manifest.lock */,
 				DA29C55119A530C400FFF7D5 /* Sources */,
 				DA29C55219A530C400FFF7D5 /* Frameworks */,
 				DA29C55319A530C400FFF7D5 /* Resources */,
-				60835B1208FEE4EE0BD4A561 /* [CP] Embed Pods Frameworks */,
-				A92C9615D94C947F64F915F7 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -372,12 +332,10 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = DA9909321C9000B200F70573 /* Build configuration list for PBXNativeTarget "SwiftExample" */;
 			buildPhases = (
-				2004686089B047D994166E3F /* [CP] Check Pods Manifest.lock */,
 				DA9909121C9000B200F70573 /* Sources */,
 				DA9909131C9000B200F70573 /* Frameworks */,
 				DA9909141C9000B200F70573 /* Headers */,
 				DA9909151C9000B200F70573 /* Resources */,
-				E7F603A86B0D3D08DD197FFB /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -392,12 +350,9 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = DA9909341C9000B200F70573 /* Build configuration list for PBXNativeTarget "SwiftExampleTests" */;
 			buildPhases = (
-				AAAE1570430B5D2E9F2C8401 /* [CP] Check Pods Manifest.lock */,
 				DA99091C1C9000B200F70573 /* Sources */,
 				DA99091D1C9000B200F70573 /* Frameworks */,
 				DA99091E1C9000B200F70573 /* Resources */,
-				762F44664C362DDF292C5E9C /* [CP] Embed Pods Frameworks */,
-				6BDB9247F72196C955D8759A /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -406,6 +361,9 @@
 				DA9909251C9000B200F70573 /* PBXTargetDependency */,
 			);
 			name = SwiftExampleTests;
+			packageProductDependencies = (
+				206D257E8FA7B6B4B3B7DA18 /* HeapInspector */,
+			);
 			productName = SwiftExampleTests;
 			productReference = DA9909201C9000B200F70573 /* SwiftExampleTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -436,13 +394,16 @@
 				};
 			};
 			buildConfigurationList = DA29C53519A530C400FFF7D5 /* Build configuration list for PBXProject "HeapInspectorExample" */;
-			compatibilityVersion = "Xcode 3.2";
+			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = English;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 			);
 			mainGroup = DA29C53119A530C400FFF7D5;
+			packageReferences = (
+				64BADBA1AB0A55D5C9068B2C /* XCLocalSwiftPackageReference ".." */,
+			);
 			productRefGroup = DA29C53B19A530C400FFF7D5 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -494,174 +455,6 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		2004686089B047D994166E3F /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_ROOT}/../Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n";
-			showEnvVarsInLog = 0;
-		};
-		344357C330D483C6A5A460B3 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-			);
-			name = "[CP] Copy Pods Resources";
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-HeapInspectorExample/Pods-HeapInspectorExample-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		4C1B8165F9FAF79564C92B4F /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_ROOT}/../Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n";
-			showEnvVarsInLog = 0;
-		};
-		60835B1208FEE4EE0BD4A561 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-HeapInspectorExampleTests/Pods-HeapInspectorExampleTests-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		6BDB9247F72196C955D8759A /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-			);
-			name = "[CP] Copy Pods Resources";
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-SwiftExampleTests/Pods-SwiftExampleTests-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		707CF2D8E2BEA34650A96A14 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_ROOT}/../Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n";
-			showEnvVarsInLog = 0;
-		};
-		762F44664C362DDF292C5E9C /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-SwiftExampleTests/Pods-SwiftExampleTests-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		A92C9615D94C947F64F915F7 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-			);
-			name = "[CP] Copy Pods Resources";
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-HeapInspectorExampleTests/Pods-HeapInspectorExampleTests-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		AAAE1570430B5D2E9F2C8401 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_ROOT}/../Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n";
-			showEnvVarsInLog = 0;
-		};
-		BD819B57956DFA17CF112F0A /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-HeapInspectorExample/Pods-HeapInspectorExample-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		E7F603A86B0D3D08DD197FFB /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-			);
-			name = "[CP] Copy Pods Resources";
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-SwiftExample/Pods-SwiftExample-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
 		DA29C53619A530C400FFF7D5 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -679,7 +472,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				DABCA51819A5339300331B1B /* RMRootViewController.m in Sources */,
 				DA29C56319A530C400FFF7D5 /* HeapInspectorTests.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -786,10 +578,10 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
-				SWIFT_VERSION = 3.0.1;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -827,10 +619,10 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				SDKROOT = iphoneos;
 				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
-				SWIFT_VERSION = 3.0.1;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VALIDATE_PRODUCT = YES;
 			};
@@ -838,7 +630,6 @@
 		};
 		DA29C56719A530C400FFF7D5 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = F4E3D1F1D6D0A53E4723C80D /* Pods-HeapInspectorExample.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -856,7 +647,6 @@
 		};
 		DA29C56819A530C400FFF7D5 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 917BE58982E5C319A74BF84E /* Pods-HeapInspectorExample.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -874,7 +664,6 @@
 		};
 		DA29C56A19A530C400FFF7D5 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 32651E258CBC275093836D38 /* Pods-HeapInspectorExampleTests.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(BUILT_PRODUCTS_DIR)/HeapInspectorExample.app/HeapInspectorExample";
@@ -889,6 +678,10 @@
 					"DEBUG=1",
 					"$(inherited)",
 				);
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../../src/include",
+				);
 				INFOPLIST_FILE = "HeapInspectorExampleTests/HeapInspectorExampleTests-Info.plist";
 				OTHER_LDFLAGS = "$(inherited)";
 				PRODUCT_BUNDLE_IDENTIFIER = "net.enterprise.${PRODUCT_NAME:rfc1034identifier}";
@@ -900,7 +693,6 @@
 		};
 		DA29C56B19A530C400FFF7D5 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 1EB344B8B7409E1D6BE7AC1C /* Pods-HeapInspectorExampleTests.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(BUILT_PRODUCTS_DIR)/HeapInspectorExample.app/HeapInspectorExample";
@@ -911,6 +703,10 @@
 				);
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "HeapInspectorExample/HeapInspectorExample-Prefix.pch";
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../../src/include",
+				);
 				INFOPLIST_FILE = "HeapInspectorExampleTests/HeapInspectorExampleTests-Info.plist";
 				OTHER_LDFLAGS = "$(inherited)";
 				PRODUCT_BUNDLE_IDENTIFIER = "net.enterprise.${PRODUCT_NAME:rfc1034identifier}";
@@ -922,7 +718,6 @@
 		};
 		DA99092E1C9000B200F70573 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = AF4F4D85D18EA0690E9C2128 /* Pods-SwiftExample.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CLANG_ENABLE_MODULES = YES;
@@ -939,7 +734,7 @@
 				GCC_NO_COMMON_BLOCKS = YES;
 				INFOPLIST_FILE = SwiftExample/Info.plist;
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				MTL_ENABLE_DEBUG_INFO = YES;
 				OTHER_LDFLAGS = "$(inherited)";
@@ -947,7 +742,7 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				SWIFT_VERSION = 3.0.1;
+				SWIFT_VERSION = 5.0;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
@@ -955,7 +750,6 @@
 		};
 		DA99092F1C9000B200F70573 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 362EAE44AB0DC9D4ED16E077 /* Pods-SwiftExample.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CLANG_ENABLE_MODULES = YES;
@@ -972,14 +766,14 @@
 				GCC_NO_COMMON_BLOCKS = YES;
 				INFOPLIST_FILE = SwiftExample/Info.plist;
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				MTL_ENABLE_DEBUG_INFO = NO;
 				OTHER_LDFLAGS = "$(inherited)";
 				PRODUCT_BUNDLE_IDENTIFIER = TW.SwiftExample;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
-				SWIFT_VERSION = 3.0.1;
+				SWIFT_VERSION = 5.0;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
@@ -987,7 +781,6 @@
 		};
 		DA9909301C9000B200F70573 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 0A3CE25D83F6A95B5ECBC724 /* Pods-SwiftExampleTests.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
@@ -996,21 +789,19 @@
 				ENABLE_TESTABILITY = YES;
 				GCC_NO_COMMON_BLOCKS = YES;
 				INFOPLIST_FILE = SwiftExampleTests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				MTL_ENABLE_DEBUG_INFO = YES;
 				OTHER_LDFLAGS = "$(inherited)";
 				PRODUCT_BUNDLE_IDENTIFIER = TW.SwiftExampleTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				SWIFT_VERSION = 3.0.1;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HeapInspectorExample.app/HeapInspectorExample";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
 		};
 		DA9909311C9000B200F70573 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 4E6B339048E977DAC844CEC4 /* Pods-SwiftExampleTests.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
@@ -1019,14 +810,13 @@
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_NO_COMMON_BLOCKS = YES;
 				INFOPLIST_FILE = SwiftExampleTests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				MTL_ENABLE_DEBUG_INFO = NO;
 				OTHER_LDFLAGS = "$(inherited)";
 				PRODUCT_BUNDLE_IDENTIFIER = TW.SwiftExampleTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 3.0.1;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HeapInspectorExample.app/HeapInspectorExample";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
 		};
@@ -1079,6 +869,24 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		64BADBA1AB0A55D5C9068B2C /* XCLocalSwiftPackageReference ".." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		206D257E8FA7B6B4B3B7DA18 /* HeapInspector */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HeapInspector;
+		};
+		C8FE83C6864A784DF2044C50 /* HeapInspector */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HeapInspector;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = DA29C53219A530C400FFF7D5 /* Project object */;
 }

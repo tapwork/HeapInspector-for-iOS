@@ -12,6 +12,7 @@
 #import <objc/objc.h>
 #import <objc/runtime.h>
 #import "HINSPHeapStackInspector.h"
+#import "HINSPRecorder.h"
 #import "HINSPHeapStackTableViewController.h"
 
 static HINSPDebug *twDebug = nil;
@@ -29,13 +30,14 @@ static HINSPDebug *twDebug = nil;
 {
     self = [super init];
     if (self) {
+        HINSPLinkObjectCategory();
         [NSObject startSwizzle];
         [[self class] recordBacktraces:YES];
 
-        CGRect rect = [UIScreen mainScreen].bounds;
-        HINSPDebugWindow *window = [[HINSPDebugWindow alloc] initWithFrame:rect];
-        [window setHidden:NO];
+        // Sized as soon as it belongs to a scene, see attachWindowToScene:
+        HINSPDebugWindow *window = [[HINSPDebugWindow alloc] initWithFrame:CGRectZero];
         window.windowLevel = UIWindowLevelStatusBar + 50;
+        [window setHidden:NO];
         [window.recordButton addTarget:self
                                 action:@selector(recordButtonTapped:)
                       forControlEvents:UIControlEventTouchUpInside];
@@ -54,8 +56,71 @@ static HINSPDebug *twDebug = nil;
         rootViewController.view.alpha = 0.0;
         _rootViewController = rootViewController;
         _window.rootViewController = rootViewController;
+
+        // In a scene based app a window only shows up once it belongs to a scene.
+        // Started from application:didFinishLaunching: there is none yet, so we wait for the first one.
+        [self attachWindowToScene:[[self class] preferredWindowScene]];
+        if (!_window.windowScene) {
+            NSNotificationCenter *center = [NSNotificationCenter defaultCenter];
+            [center addObserver:self
+                       selector:@selector(sceneDidBecomeAvailable:)
+                           name:UISceneWillConnectNotification
+                         object:nil];
+            [center addObserver:self
+                       selector:@selector(sceneDidBecomeAvailable:)
+                           name:UISceneDidActivateNotification
+                         object:nil];
+        }
     }
     return self;
+}
+
+- (void)dealloc
+{
+    [[NSNotificationCenter defaultCenter] removeObserver:self];
+}
+
+#pragma mark - Window scene
+
++ (UIWindowScene *)preferredWindowScene
+{
+    UIWindowScene *fallback = nil;
+    for (UIScene *scene in [UIApplication sharedApplication].connectedScenes) {
+        if (![scene isKindOfClass:[UIWindowScene class]]) {
+            continue;
+        }
+        if (scene.activationState == UISceneActivationStateForegroundActive) {
+            return (UIWindowScene *)scene;
+        }
+        if (!fallback) {
+            fallback = (UIWindowScene *)scene;
+        }
+    }
+    return fallback;
+}
+
+- (void)attachWindowToScene:(UIWindowScene *)scene
+{
+    // An app without a scene manifest gets its windows attached by UIKit
+    scene = _window.windowScene ?: scene;
+    if (!scene) {
+        return;
+    }
+    if (!_window.windowScene) {
+        _window.windowScene = scene;
+    }
+    _window.frame = scene.coordinateSpace.bounds;
+    [_window setHidden:NO];
+}
+
+- (void)sceneDidBecomeAvailable:(NSNotification *)notification
+{
+    if ([notification.object isKindOfClass:[UIWindowScene class]]) {
+        [self attachWindowToScene:notification.object];
+    }
+    if (_window.windowScene) {
+        [[NSNotificationCenter defaultCenter] removeObserver:self];
+    }
 }
 
 - (void)showInfoLabel
