@@ -7,72 +7,76 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0943F00861B8107BDD192B91A7A5283A /* HINSPDebugWindow.m in Sources */ = {isa = PBXBuildFile; fileRef = 588E8F8CD8B27C10B0E6B7C7563A5E62 /* HINSPDebugWindow.m */; };
-		0EFDA6657C730B7BCA55A36B8AA07246 /* HINSPRefHistoryTableViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = CDA43529526072071F994DDA55E65AFE /* HINSPRefHistoryTableViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		035A54087C3E858AFD8C68E9BA2180BC /* HINSPRecorder.h in Headers */ = {isa = PBXBuildFile; fileRef = A5ECA9289D233578A1055946068CB92B /* HINSPRecorder.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		03D9CADCDBBD0BFB537F153B97A2EB4D /* HINSPHeapStackTableViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = E07B46BCACA6DD1E14D57109F490D64A /* HINSPHeapStackTableViewController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		04B57C8F17A7E447CAB710CB9B03AA22 /* HINSPResponderChainViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 6014094A92C2A963C4AA275E70720469 /* HINSPResponderChainViewController.m */; };
+		0FA379BB49981A386F4DB7B2B9652816 /* NSObject+HeapInspector.h in Headers */ = {isa = PBXBuildFile; fileRef = 3812458C3ADA07F1519AF273DD16FD28 /* NSObject+HeapInspector.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1605C215A72194FADF459CB8BC28660C /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ECF4CA3AF5536D14B4E015504E7AEEC0 /* UIKit.framework */; };
+		1704C53496F7C08C397849011E370767 /* HINSPDebug.h in Headers */ = {isa = PBXBuildFile; fileRef = C40D8B2C93BB6678A876E5FA5AE1C81E /* HINSPDebug.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1C5CBDC965E39571A52324BE10BA05BF /* HINSPRefHistoryTableViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 8B2C96F52407299EC8CA3CE111507EA6 /* HINSPRefHistoryTableViewController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		1E1E0099B514C45CC2C3AA1EDA1E20D0 /* HINSPShowViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 4F86BCD5847CC1627590A24652898E82 /* HINSPShowViewController.m */; };
+		20DB953AE32D10BB2C13523AD9CDADA5 /* HINSPDebugWindow.h in Headers */ = {isa = PBXBuildFile; fileRef = 5D282AD1829440BF51B0DDFD747E23FF /* HINSPDebugWindow.h */; settings = {ATTRIBUTES = (Project, ); }; };
 		26263718DF08DE91089074655F759E01 /* Pods-SwiftExample-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = A60488FBD61F157F73CF2EA94942FD4D /* Pods-SwiftExample-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		2A396C47A7C7D6AF7D68CB173AC25E76 /* HINSPDebugWindow.h in Headers */ = {isa = PBXBuildFile; fileRef = F5FD9D1D1372DD5F9883EC91E74B1580 /* HINSPDebugWindow.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		2AEFFC52C8717D7DED7E16BA7D426652 /* Pods-HeapInspectorExample-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 95C475083CE6989A172A40DB08F3A0D6 /* Pods-HeapInspectorExample-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		2CE9F8615E1B8B5C1F8073ED3F019C6D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		2CE9F8615E1B8B5C1F8073ED3F019C6D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8193349D819536E58C58A34C1B7DF545 /* Foundation.framework */; };
 		2D1A14F760F7E871E92A06A1B017A0C5 /* Pods-HeapInspectorExampleTests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = E40193316C26240F8358921F8D3C203C /* Pods-HeapInspectorExampleTests-dummy.m */; };
-		2E2240FBF66D5F595C00C9ACAF7C3F62 /* HeapInspector-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 9AAFAF5E93448D79B6EC4DC1F1395572 /* HeapInspector-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2D490B2831D789ABAE2B8B65AB999858 /* HINSPClassDumpTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 5D467BA99AA7E835CFC2F3A6CA18176C /* HINSPClassDumpTableViewController.m */; };
+		2D636346E465566507E3CDA3B7D9E90B /* HeapInspector-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 2A5FC6827ED329468C5C741D11298E42 /* HeapInspector-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2EC4FC6349EE9A63A34177F3453154AC /* HeapInspector.h in Headers */ = {isa = PBXBuildFile; fileRef = 11D9172E17A291019087174C9529C58E /* HeapInspector.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2F4386A28990A0E1065DAC78F057F987 /* HINSPDebugWindow.m in Sources */ = {isa = PBXBuildFile; fileRef = 54FDEDA7AE96F1DF56864902ADFC1808 /* HINSPDebugWindow.m */; };
 		35E06791109D32787A91CD56DB1C6BB8 /* Pods-SwiftExample-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = F4CB2D00F013329F574E3CE865BE1001 /* Pods-SwiftExample-dummy.m */; };
-		3CB5295ED0B8D41208E790F5B5E913A6 /* HINSPDebug.h in Headers */ = {isa = PBXBuildFile; fileRef = D139E1ACB2F779EE34F278CE8B0974FF /* HINSPDebug.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		3E392FBC8AF93290608BAA4BFAA71736 /* HINSPTableViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 8BA9BF87263999FFA4C9381993F00CA6 /* HINSPTableViewCell.m */; };
-		3E47B72DC5A656997030B96B2D4C09AF /* HINSPRecordButton.h in Headers */ = {isa = PBXBuildFile; fileRef = F7B5A3E074C6AEE63C4464EEA531F5FB /* HINSPRecordButton.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		3EAB031DE1CD13ED432A67ECBB3203FF /* HINSPHeapStackDetailTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = E690B6F30042CF42C46477B376B3507D /* HINSPHeapStackDetailTableViewController.m */; };
-		45B057F32B04BF43A0F723323003DF60 /* HINSPRecordButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 121C5AC9CBE6FB97F133FE29FD04C2FB /* HINSPRecordButton.m */; };
+		3C25478F2DC9261CFA5F46BBC69543F7 /* HINSPTableViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 486F49ABB745AACB8435BA3EA0A0C5C1 /* HINSPTableViewCell.m */; };
+		3C6D752B3A4E3064567B59504E5737CF /* NSObject+HeapInspector.m in Sources */ = {isa = PBXBuildFile; fileRef = 3CF07807D83C0D312365659CB364C836 /* NSObject+HeapInspector.m */; };
+		44063E93BECBE14362466A290EED0513 /* HINSPHeapStackTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 5CBFC6FEEFDCF2A37EA22A1E25EB329A /* HINSPHeapStackTableViewController.m */; };
+		49D46BA58ACE36FD96900F79F2F16A7D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8193349D819536E58C58A34C1B7DF545 /* Foundation.framework */; };
 		4A2E52713736F3E0B15950DB591181D7 /* Pods-HeapInspectorExampleTests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = A236F4B351875D38EEBB6809DEF9B00C /* Pods-HeapInspectorExampleTests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		52150DF784715A91C92E9E088C3D4AB3 /* HINSPShowViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 192CDC1F63C90C06478F0D0D981A9F66 /* HINSPShowViewController.m */; };
-		55FDA0A24F0D035A2333A20A580EB947 /* HINSPTableViewCell.h in Headers */ = {isa = PBXBuildFile; fileRef = 969F3489297FDA55F68A63BC9B015072 /* HINSPTableViewCell.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		6F851CDB34C79659D5C0D852826CCAF0 /* HINSPHeapStackInspector.h in Headers */ = {isa = PBXBuildFile; fileRef = D2EF4A706F48B1029BC3611BFDEAE788 /* HINSPHeapStackInspector.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		70E94ED6C11E198DA63BBBFB8AF542C3 /* HINSPHeapStackDetailTableViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 55F8A49021E1ADC5EAA6FD3F9844AD44 /* HINSPHeapStackDetailTableViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		748ACCBA26DB8B296A728061BC7A06D0 /* HINSPTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = E5C7DAC4915D53198B87C640632101D7 /* HINSPTableViewController.m */; };
-		7871BF2F1D362C52EF9380FE7EE18D7F /* HINSPDebug.m in Sources */ = {isa = PBXBuildFile; fileRef = A243D94AFD25642F65375B5E984F4C33 /* HINSPDebug.m */; };
+		4BEFB74F9D5124C11B54925DFA7CFF45 /* HINSPDebug.m in Sources */ = {isa = PBXBuildFile; fileRef = 7C5C7FE4F9BD2BBD26D7FF6A0FDAD9C7 /* HINSPDebug.m */; };
+		4FCA6AC34BB9125235F13C765902C1F1 /* HeapInspector-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = BF8861E0E4388DD3A3D2A5A065A6DDB2 /* HeapInspector-dummy.m */; };
+		6BE587D150CCEEA3956B01D864B7A249 /* HINSPShowViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = B202D7B4B699E6634A08F427EE24196A /* HINSPShowViewController.h */; settings = {ATTRIBUTES = (Project, ); }; };
 		789638B3986ADF4421548D62EF5F859B /* Pods-SwiftExampleTests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 1E3B3299F9101E017EA268C0E8D7B9C1 /* Pods-SwiftExampleTests-dummy.m */; };
-		7D5954A6CC90D3627B5D8B1EDE2E08C8 /* HINSPRefHistoryTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3AC14DE5DE86A97853020D32D9326380 /* HINSPRefHistoryTableViewController.m */; };
-		80357FB0E7F226CD1E10DDE1D94992D5 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
-		83846336CBE5D1DC2779CE1D5B7231FB /* HINSPHeapStackInspector.m in Sources */ = {isa = PBXBuildFile; fileRef = 67BB827C14405AAE227F491160DC3F9B /* HINSPHeapStackInspector.m */; };
-		892ED75DAE13B350B6AEB4D4DD2CF06C /* HINSPShowViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = D68C00FAA2AC27B090B8BA7F4663DD1E /* HINSPShowViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		89879AF1D6477325CD992CB231AC3423 /* HINSPClassDumpTableViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 34F672A78F1D849CF910A3666808FF44 /* HINSPClassDumpTableViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		8B250713B27747CF754AAB241A1463AD /* HINSPHeapStackTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 0208CEDA5B47605483D2A6F39B8020C8 /* HINSPHeapStackTableViewController.m */; };
-		902454293AEDA8F7916F158CB5B0C91E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
-		920106CF35020AF2BC9C6A78B3643EFB /* HeapInspector-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 4849B57B2FB26616748753C65BC74BF6 /* HeapInspector-dummy.m */; };
+		7E6C43F76AF80BA9A3F4027EE27F27FA /* HINSPRecorder.c in Sources */ = {isa = PBXBuildFile; fileRef = A1FEDF2E88A3AD2E330D7404B14F4CF5 /* HINSPRecorder.c */; };
+		80357FB0E7F226CD1E10DDE1D94992D5 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8193349D819536E58C58A34C1B7DF545 /* Foundation.framework */; };
+		8315D4B9229AF79762507168BB43135B /* HINSPResponderChainViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 460DA9AA37E5991694B757976CED887C /* HINSPResponderChainViewController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		8ECF481F4098CF11F603F91DDBC38062 /* HINSPTableViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 769F4135EFF6E1B1615729F504BB7CC4 /* HINSPTableViewController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		902454293AEDA8F7916F158CB5B0C91E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8193349D819536E58C58A34C1B7DF545 /* Foundation.framework */; };
 		9AEFBE2C2A81E01D71F2A2B7A2CD394B /* Pods-HeapInspectorExample-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 1E3531D374D0173AB600229A3056A937 /* Pods-HeapInspectorExample-dummy.m */; };
+		9B25AE32A56537AC83557E87918E3C0E /* HINSPHeapStackDetailTableViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = BF84D923671A0E05C42FE97EB661A813 /* HINSPHeapStackDetailTableViewController.h */; settings = {ATTRIBUTES = (Project, ); }; };
 		9B77C5789FBECCC4ABD7689B007CC631 /* Pods-SwiftExampleTests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = C8785969E21E6CFAA4F4AB32D27D2659 /* Pods-SwiftExampleTests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		A2AA60103257B0024987CE1FCDC7876D /* HINSPClassDumpTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 4A3CB0CFF7183857F1573B31F6119AF0 /* HINSPClassDumpTableViewController.m */; };
-		A839F2CE1198411A84A79281D62AA901 /* NSObject+HeapInspector.m in Sources */ = {isa = PBXBuildFile; fileRef = CEC74E4AEB166C51299F6A245D3828CD /* NSObject+HeapInspector.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
-		BA518014DDE103C1DCFF60DB35503DB5 /* HINSPResponderChainViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DCBBB81C6BCFC4A386565E5F323605B4 /* HINSPResponderChainViewController.m */; };
-		D0AA56746307E514FD65CD55FDFC962E /* HINSPHeapStackTableViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = B62447E65C340EFC44A8CD6CB4EA5A2D /* HINSPHeapStackTableViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		D6281258B3E262414412F09C5314F27A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
-		E1039DBF22EDDA0D330171A0E000D615 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
-		E646D01A1C97CC5E6CD3127F42D6B571 /* HINSPTableViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 4AF1223DA7C83102458B2F7D91E83FE3 /* HINSPTableViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		E938884492C7FE5CD7EEE0B9D286F6AE /* HINSPResponderChainViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = E717715CAB1BD927FFBAC9E96CD7AA14 /* HINSPResponderChainViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		EA60933D3E3B6AD995E0698CBD9B59F7 /* NSObject+HeapInspector.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BB9BD5470CABAF0669D6BC8C46A3886 /* NSObject+HeapInspector.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9BA4D17C47CA7F6DA7C4AA2AEF539C20 /* HINSPHeapStackInspector.m in Sources */ = {isa = PBXBuildFile; fileRef = 59934BBC705AA6F568C0A8DF661633ED /* HINSPHeapStackInspector.m */; };
+		B2E8C5958BB62796E0CBD168341B4740 /* HINSPHeapStackInspector.h in Headers */ = {isa = PBXBuildFile; fileRef = 7EFFBB781F161274B75E6FBD59B1A0ED /* HINSPHeapStackInspector.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B4C99A67120E1366CF2F127D1D1B960C /* HINSPRecordButton.h in Headers */ = {isa = PBXBuildFile; fileRef = 79A61E3738CE1B38F8DDBC0C72744EE2 /* HINSPRecordButton.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B5B30F4C598E2BCAD14676FE02709D0E /* HINSPRefHistoryTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = B034DC709DB7866DEFC5FF2FC7C0B33D /* HINSPRefHistoryTableViewController.m */; };
+		B9E0126ED4DF6C2A74077827E0E82234 /* HINSPTableViewCell.h in Headers */ = {isa = PBXBuildFile; fileRef = E5D5AF40997B481CF14B76AEDECC5B6C /* HINSPTableViewCell.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C8ED977A879F5DDD19AD58241CC01571 /* HINSPRecordButton.m in Sources */ = {isa = PBXBuildFile; fileRef = A5392A1EFBFA25779230754B2B404A40 /* HINSPRecordButton.m */; };
+		D6281258B3E262414412F09C5314F27A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8193349D819536E58C58A34C1B7DF545 /* Foundation.framework */; };
+		D6E6E8E43C73540B93F916CA5459027D /* HINSPClassDumpTableViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = B9B8C5D0B408474735D71D0E04AC2E16 /* HINSPClassDumpTableViewController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		D9B2FC96F36D92E34797ADD68FD4FFC4 /* HINSPTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DD6EDD3B28734E6688A206CAC97E9AE3 /* HINSPTableViewController.m */; };
+		FFF1F92694CD9BAAFF97D0CDA33456DF /* HINSPHeapStackDetailTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 5A85335A4F71C1BE7E793B3B9E6265EF /* HINSPHeapStackDetailTableViewController.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		73A2892F3A2B766F4FD04A39E37ACF35 /* PBXContainerItemProxy */ = {
+		451C60E258222B67ADBE4CC8C2596B2D /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 9F32A1CD1E72077A7E1BFEAE51F3CF2A;
 			remoteInfo = HeapInspector;
 		};
-		DB1A5404256C533C3107CB3BCC32BE79 /* PBXContainerItemProxy */ = {
+		857C40DD8AEAF43CE99FBFF3D27812FB /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 9F32A1CD1E72077A7E1BFEAE51F3CF2A;
 			remoteInfo = HeapInspector;
 		};
-		E445178DD5E145CA6FC6C2608DC49370 /* PBXContainerItemProxy */ = {
+		D3A0F89711312CB384823FFF076E2619 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 9F32A1CD1E72077A7E1BFEAE51F3CF2A;
 			remoteInfo = HeapInspector;
 		};
-		E79E2E49E2C0A81578E0724E6A7F3F40 /* PBXContainerItemProxy */ = {
+		F852C982EF6D89DDAD10958AFCCD53D1 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
@@ -83,99 +87,104 @@
 
 /* Begin PBXFileReference section */
 		013D37C6D2D63EA98EFD046F8B5FD724 /* Pods-HeapInspectorExampleTests-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-HeapInspectorExampleTests-frameworks.sh"; sourceTree = "<group>"; };
-		0208CEDA5B47605483D2A6F39B8020C8 /* HINSPHeapStackTableViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPHeapStackTableViewController.m; path = src/HINSPHeapStackTableViewController.m; sourceTree = "<group>"; };
-		0D95FB3CD3D937BA592B96F038B77395 /* HeapInspector-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "HeapInspector-Info.plist"; sourceTree = "<group>"; };
+		0A7B5136B03910A203D11FD9EACD4CCA /* HeapInspector.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = HeapInspector.modulemap; sourceTree = "<group>"; };
 		116E84A6BFB0B2679707E4ADD5A65B9B /* Pods-HeapInspectorExample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-HeapInspectorExample.release.xcconfig"; sourceTree = "<group>"; };
-		121C5AC9CBE6FB97F133FE29FD04C2FB /* HINSPRecordButton.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPRecordButton.m; path = src/HINSPRecordButton.m; sourceTree = "<group>"; };
+		11D9172E17A291019087174C9529C58E /* HeapInspector.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = HeapInspector.h; sourceTree = "<group>"; };
 		1395DDA0AAD356830E27183A070A7685 /* Pods-SwiftExample.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SwiftExample.modulemap"; sourceTree = "<group>"; };
 		16A21372C231128411A6D9FEC978A5A0 /* Pods-SwiftExample-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SwiftExample-acknowledgements.markdown"; sourceTree = "<group>"; };
-		192CDC1F63C90C06478F0D0D981A9F66 /* HINSPShowViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPShowViewController.m; path = src/HINSPShowViewController.m; sourceTree = "<group>"; };
 		19D0D1408F68400BBFA93AB3B72685B2 /* Pods-SwiftExampleTests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-SwiftExampleTests"; path = Pods_SwiftExampleTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		1E3531D374D0173AB600229A3056A937 /* Pods-HeapInspectorExample-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-HeapInspectorExample-dummy.m"; sourceTree = "<group>"; };
 		1E3B3299F9101E017EA268C0E8D7B9C1 /* Pods-SwiftExampleTests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SwiftExampleTests-dummy.m"; sourceTree = "<group>"; };
 		27E333D9BDEDE3A85D3485807C3B10B1 /* Pods-HeapInspectorExample.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-HeapInspectorExample.modulemap"; sourceTree = "<group>"; };
+		2A5FC0FBFA93C5C606F8E32DEB9C559F /* HeapInspector.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = HeapInspector.release.xcconfig; sourceTree = "<group>"; };
+		2A5FC6827ED329468C5C741D11298E42 /* HeapInspector-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "HeapInspector-umbrella.h"; sourceTree = "<group>"; };
 		2C4BA3A498FE1FCE8E014CC704D44A22 /* Pods-SwiftExampleTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SwiftExampleTests.release.xcconfig"; sourceTree = "<group>"; };
-		2E56AE9901D16746159D44E5D1966C16 /* HeapInspector.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = HeapInspector.release.xcconfig; sourceTree = "<group>"; };
 		304A32ABE9B35E9FD5D61AC46C3D3F08 /* Pods-SwiftExampleTests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SwiftExampleTests-acknowledgements.markdown"; sourceTree = "<group>"; };
-		34F672A78F1D849CF910A3666808FF44 /* HINSPClassDumpTableViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPClassDumpTableViewController.h; path = src/HINSPClassDumpTableViewController.h; sourceTree = "<group>"; };
 		35DA4E79805F97EB9A450C04AA786499 /* Pods-HeapInspectorExampleTests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-HeapInspectorExampleTests-Info.plist"; sourceTree = "<group>"; };
-		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		39DF92D05E53E590DFFB03C33A58C7F2 /* HeapInspector.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = HeapInspector.debug.xcconfig; sourceTree = "<group>"; };
+		3812458C3ADA07F1519AF273DD16FD28 /* NSObject+HeapInspector.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "NSObject+HeapInspector.h"; sourceTree = "<group>"; };
 		3A675E06559E02FE9BC42C0BEFCBA38A /* Pods-SwiftExampleTests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SwiftExampleTests.modulemap"; sourceTree = "<group>"; };
-		3AC14DE5DE86A97853020D32D9326380 /* HINSPRefHistoryTableViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPRefHistoryTableViewController.m; path = src/HINSPRefHistoryTableViewController.m; sourceTree = "<group>"; };
-		3BB9BD5470CABAF0669D6BC8C46A3886 /* NSObject+HeapInspector.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSObject+HeapInspector.h"; path = "src/NSObject+HeapInspector.h"; sourceTree = "<group>"; };
 		3CC74FFC09C0ACFF84887C16F149CA4F /* Pods-HeapInspectorExample-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-HeapInspectorExample-frameworks.sh"; sourceTree = "<group>"; };
+		3CF07807D83C0D312365659CB364C836 /* NSObject+HeapInspector.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSObject+HeapInspector.m"; path = "src/NSObject+HeapInspector.m"; sourceTree = "<group>"; };
 		3FE4368BCE5FC1116173783D02050185 /* Pods-HeapInspectorExampleTests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-HeapInspectorExampleTests.modulemap"; sourceTree = "<group>"; };
 		413F7067A30C24FA2D9857542C919DBA /* Pods-SwiftExample */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-SwiftExample"; path = Pods_SwiftExample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		4849B57B2FB26616748753C65BC74BF6 /* HeapInspector-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "HeapInspector-dummy.m"; sourceTree = "<group>"; };
-		4971AD49791B0E2DE1EBB6BB0E58F3E4 /* HeapInspector-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "HeapInspector-prefix.pch"; sourceTree = "<group>"; };
+		460DA9AA37E5991694B757976CED887C /* HINSPResponderChainViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPResponderChainViewController.h; path = src/HINSPResponderChainViewController.h; sourceTree = "<group>"; };
+		486F49ABB745AACB8435BA3EA0A0C5C1 /* HINSPTableViewCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPTableViewCell.m; path = src/HINSPTableViewCell.m; sourceTree = "<group>"; };
 		4A2DB8393BE49803DEC26CF6C23F48C8 /* Pods-SwiftExampleTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SwiftExampleTests.debug.xcconfig"; sourceTree = "<group>"; };
-		4A3CB0CFF7183857F1573B31F6119AF0 /* HINSPClassDumpTableViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPClassDumpTableViewController.m; path = src/HINSPClassDumpTableViewController.m; sourceTree = "<group>"; };
-		4AF1223DA7C83102458B2F7D91E83FE3 /* HINSPTableViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPTableViewController.h; path = src/HINSPTableViewController.h; sourceTree = "<group>"; };
-		55F8A49021E1ADC5EAA6FD3F9844AD44 /* HINSPHeapStackDetailTableViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPHeapStackDetailTableViewController.h; path = src/HINSPHeapStackDetailTableViewController.h; sourceTree = "<group>"; };
-		588E8F8CD8B27C10B0E6B7C7563A5E62 /* HINSPDebugWindow.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPDebugWindow.m; path = src/HINSPDebugWindow.m; sourceTree = "<group>"; };
-		59470A6C46FA6399E6248CDA493B3C8A /* LICENSE.md */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE.md; sourceTree = "<group>"; };
-		67BB827C14405AAE227F491160DC3F9B /* HINSPHeapStackInspector.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPHeapStackInspector.m; path = src/HINSPHeapStackInspector.m; sourceTree = "<group>"; };
+		4F86BCD5847CC1627590A24652898E82 /* HINSPShowViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPShowViewController.m; path = src/HINSPShowViewController.m; sourceTree = "<group>"; };
+		50F4D9F4624BADE2BFFB012AA9989AEF /* LICENSE.md */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE.md; sourceTree = "<group>"; };
+		5212D2755DCEF07A55A5566048E62A87 /* HeapInspector.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = HeapInspector.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		54FDEDA7AE96F1DF56864902ADFC1808 /* HINSPDebugWindow.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPDebugWindow.m; path = src/HINSPDebugWindow.m; sourceTree = "<group>"; };
+		59934BBC705AA6F568C0A8DF661633ED /* HINSPHeapStackInspector.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPHeapStackInspector.m; path = src/HINSPHeapStackInspector.m; sourceTree = "<group>"; };
+		5A85335A4F71C1BE7E793B3B9E6265EF /* HINSPHeapStackDetailTableViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPHeapStackDetailTableViewController.m; path = src/HINSPHeapStackDetailTableViewController.m; sourceTree = "<group>"; };
+		5CBFC6FEEFDCF2A37EA22A1E25EB329A /* HINSPHeapStackTableViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPHeapStackTableViewController.m; path = src/HINSPHeapStackTableViewController.m; sourceTree = "<group>"; };
+		5D282AD1829440BF51B0DDFD747E23FF /* HINSPDebugWindow.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPDebugWindow.h; path = src/HINSPDebugWindow.h; sourceTree = "<group>"; };
+		5D467BA99AA7E835CFC2F3A6CA18176C /* HINSPClassDumpTableViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPClassDumpTableViewController.m; path = src/HINSPClassDumpTableViewController.m; sourceTree = "<group>"; };
+		6014094A92C2A963C4AA275E70720469 /* HINSPResponderChainViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPResponderChainViewController.m; path = src/HINSPResponderChainViewController.m; sourceTree = "<group>"; };
 		6BEAD6DBF19B49AF1B47BB3DCD9C4B65 /* Pods-SwiftExample-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SwiftExample-acknowledgements.plist"; sourceTree = "<group>"; };
 		6ED1D2E9FC452E51A473518B57CF58DE /* Pods-HeapInspectorExampleTests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-HeapInspectorExampleTests-acknowledgements.markdown"; sourceTree = "<group>"; };
 		6EDBB0334AEE9597EE4ADB5C428F1D78 /* Pods-HeapInspectorExampleTests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-HeapInspectorExampleTests"; path = Pods_HeapInspectorExampleTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		769F4135EFF6E1B1615729F504BB7CC4 /* HINSPTableViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPTableViewController.h; path = src/HINSPTableViewController.h; sourceTree = "<group>"; };
 		77452FD7B55E91BC0150D6C663ED6BE1 /* Pods-HeapInspectorExample-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-HeapInspectorExample-Info.plist"; sourceTree = "<group>"; };
+		79A61E3738CE1B38F8DDBC0C72744EE2 /* HINSPRecordButton.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPRecordButton.h; path = src/HINSPRecordButton.h; sourceTree = "<group>"; };
+		7A87CD212538D69EA3E5CB0EE5C12CB0 /* HeapInspector.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = HeapInspector.debug.xcconfig; sourceTree = "<group>"; };
+		7C5C7FE4F9BD2BBD26D7FF6A0FDAD9C7 /* HINSPDebug.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPDebug.m; path = src/HINSPDebug.m; sourceTree = "<group>"; };
+		7EFFBB781F161274B75E6FBD59B1A0ED /* HINSPHeapStackInspector.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = HINSPHeapStackInspector.h; sourceTree = "<group>"; };
+		8193349D819536E58C58A34C1B7DF545 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		87A8EB36DD1978B328FDB597C5D0C77A /* Pods-HeapInspectorExampleTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-HeapInspectorExampleTests.release.xcconfig"; sourceTree = "<group>"; };
-		8BA9BF87263999FFA4C9381993F00CA6 /* HINSPTableViewCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPTableViewCell.m; path = src/HINSPTableViewCell.m; sourceTree = "<group>"; };
-		8E0E8C306495E4557E26A2544E0BD2F2 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		8B2C96F52407299EC8CA3CE111507EA6 /* HINSPRefHistoryTableViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPRefHistoryTableViewController.h; path = src/HINSPRefHistoryTableViewController.h; sourceTree = "<group>"; };
 		91168419E7C62A248F1048EAB562B17C /* Pods-SwiftExample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SwiftExample.release.xcconfig"; sourceTree = "<group>"; };
 		95A96833B37020399E9730B28CBA45DD /* Pods-SwiftExampleTests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SwiftExampleTests-acknowledgements.plist"; sourceTree = "<group>"; };
 		95C475083CE6989A172A40DB08F3A0D6 /* Pods-HeapInspectorExample-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-HeapInspectorExample-umbrella.h"; sourceTree = "<group>"; };
 		95CCFD730722963370CE21A8B7CD3005 /* Pods-SwiftExampleTests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SwiftExampleTests-Info.plist"; sourceTree = "<group>"; };
-		969F3489297FDA55F68A63BC9B015072 /* HINSPTableViewCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPTableViewCell.h; path = src/HINSPTableViewCell.h; sourceTree = "<group>"; };
 		9925DB99C279E5CD1C1CCA4BA9B7A4D0 /* Pods-SwiftExample-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SwiftExample-Info.plist"; sourceTree = "<group>"; };
-		9AAFAF5E93448D79B6EC4DC1F1395572 /* HeapInspector-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "HeapInspector-umbrella.h"; sourceTree = "<group>"; };
 		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A1FEDF2E88A3AD2E330D7404B14F4CF5 /* HINSPRecorder.c */ = {isa = PBXFileReference; includeInIndex = 1; name = HINSPRecorder.c; path = src/HINSPRecorder.c; sourceTree = "<group>"; };
 		A236F4B351875D38EEBB6809DEF9B00C /* Pods-HeapInspectorExampleTests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-HeapInspectorExampleTests-umbrella.h"; sourceTree = "<group>"; };
-		A243D94AFD25642F65375B5E984F4C33 /* HINSPDebug.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPDebug.m; path = src/HINSPDebug.m; sourceTree = "<group>"; };
+		A5392A1EFBFA25779230754B2B404A40 /* HINSPRecordButton.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPRecordButton.m; path = src/HINSPRecordButton.m; sourceTree = "<group>"; };
+		A5ECA9289D233578A1055946068CB92B /* HINSPRecorder.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPRecorder.h; path = src/HINSPRecorder.h; sourceTree = "<group>"; };
 		A60488FBD61F157F73CF2EA94942FD4D /* Pods-SwiftExample-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SwiftExample-umbrella.h"; sourceTree = "<group>"; };
 		A872F86833A75BD6AB01EF3E82C36BD9 /* Pods-HeapInspectorExample-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-HeapInspectorExample-acknowledgements.markdown"; sourceTree = "<group>"; };
-		B62447E65C340EFC44A8CD6CB4EA5A2D /* HINSPHeapStackTableViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPHeapStackTableViewController.h; path = src/HINSPHeapStackTableViewController.h; sourceTree = "<group>"; };
-		B73E6D215F4D72A018541C7EF70E8D39 /* HeapInspector.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = HeapInspector.modulemap; sourceTree = "<group>"; };
+		ACBDDC9B90461611B61150BC67F8CE02 /* HeapInspector-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "HeapInspector-Info.plist"; sourceTree = "<group>"; };
+		B034DC709DB7866DEFC5FF2FC7C0B33D /* HINSPRefHistoryTableViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPRefHistoryTableViewController.m; path = src/HINSPRefHistoryTableViewController.m; sourceTree = "<group>"; };
+		B202D7B4B699E6634A08F427EE24196A /* HINSPShowViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPShowViewController.h; path = src/HINSPShowViewController.h; sourceTree = "<group>"; };
+		B9B8C5D0B408474735D71D0E04AC2E16 /* HINSPClassDumpTableViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPClassDumpTableViewController.h; path = src/HINSPClassDumpTableViewController.h; sourceTree = "<group>"; };
 		BA6E9B77C2011CB39635F6BBFC59D762 /* Pods-HeapInspectorExample */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-HeapInspectorExample"; path = Pods_HeapInspectorExample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		BF84D923671A0E05C42FE97EB661A813 /* HINSPHeapStackDetailTableViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPHeapStackDetailTableViewController.h; path = src/HINSPHeapStackDetailTableViewController.h; sourceTree = "<group>"; };
+		BF8861E0E4388DD3A3D2A5A065A6DDB2 /* HeapInspector-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "HeapInspector-dummy.m"; sourceTree = "<group>"; };
 		C16D0DABAEEE58F659BE14395A0F5C42 /* Pods-SwiftExample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SwiftExample.debug.xcconfig"; sourceTree = "<group>"; };
+		C40D8B2C93BB6678A876E5FA5AE1C81E /* HINSPDebug.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = HINSPDebug.h; sourceTree = "<group>"; };
+		C71CE31CBB56ED8743836FBF8427E772 /* HeapInspector-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "HeapInspector-prefix.pch"; sourceTree = "<group>"; };
 		C8785969E21E6CFAA4F4AB32D27D2659 /* Pods-SwiftExampleTests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SwiftExampleTests-umbrella.h"; sourceTree = "<group>"; };
 		C89CAFEBA33CA1A79969CC890D0A1340 /* HeapInspector */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = HeapInspector; path = HeapInspector.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		CDA43529526072071F994DDA55E65AFE /* HINSPRefHistoryTableViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPRefHistoryTableViewController.h; path = src/HINSPRefHistoryTableViewController.h; sourceTree = "<group>"; };
 		CEB140304FDC71C9D05B2EEFD3ADCED5 /* Pods-SwiftExampleTests-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-SwiftExampleTests-frameworks.sh"; sourceTree = "<group>"; };
-		CEC74E4AEB166C51299F6A245D3828CD /* NSObject+HeapInspector.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSObject+HeapInspector.m"; path = "src/NSObject+HeapInspector.m"; sourceTree = "<group>"; };
-		D139E1ACB2F779EE34F278CE8B0974FF /* HINSPDebug.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPDebug.h; path = src/HINSPDebug.h; sourceTree = "<group>"; };
 		D23A483C3621B8AAE4B6C272A60345FB /* Pods-HeapInspectorExampleTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-HeapInspectorExampleTests.debug.xcconfig"; sourceTree = "<group>"; };
-		D2EF4A706F48B1029BC3611BFDEAE788 /* HINSPHeapStackInspector.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPHeapStackInspector.h; path = src/HINSPHeapStackInspector.h; sourceTree = "<group>"; };
-		D68C00FAA2AC27B090B8BA7F4663DD1E /* HINSPShowViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPShowViewController.h; path = src/HINSPShowViewController.h; sourceTree = "<group>"; };
-		DCBBB81C6BCFC4A386565E5F323605B4 /* HINSPResponderChainViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPResponderChainViewController.m; path = src/HINSPResponderChainViewController.m; sourceTree = "<group>"; };
+		DD6EDD3B28734E6688A206CAC97E9AE3 /* HINSPTableViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPTableViewController.m; path = src/HINSPTableViewController.m; sourceTree = "<group>"; };
+		E07B46BCACA6DD1E14D57109F490D64A /* HINSPHeapStackTableViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPHeapStackTableViewController.h; path = src/HINSPHeapStackTableViewController.h; sourceTree = "<group>"; };
 		E40193316C26240F8358921F8D3C203C /* Pods-HeapInspectorExampleTests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-HeapInspectorExampleTests-dummy.m"; sourceTree = "<group>"; };
-		E5C7DAC4915D53198B87C640632101D7 /* HINSPTableViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPTableViewController.m; path = src/HINSPTableViewController.m; sourceTree = "<group>"; };
-		E690B6F30042CF42C46477B376B3507D /* HINSPHeapStackDetailTableViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HINSPHeapStackDetailTableViewController.m; path = src/HINSPHeapStackDetailTableViewController.m; sourceTree = "<group>"; };
-		E717715CAB1BD927FFBAC9E96CD7AA14 /* HINSPResponderChainViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPResponderChainViewController.h; path = src/HINSPResponderChainViewController.h; sourceTree = "<group>"; };
-		ED250B06AA99A44F3C2A1BEF18BC1D65 /* HeapInspector.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = HeapInspector.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		E5D5AF40997B481CF14B76AEDECC5B6C /* HINSPTableViewCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPTableViewCell.h; path = src/HINSPTableViewCell.h; sourceTree = "<group>"; };
+		ECF4CA3AF5536D14B4E015504E7AEEC0 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/UIKit.framework; sourceTree = DEVELOPER_DIR; };
 		F40B97CB1A913A74F129847E2E8878ED /* Pods-HeapInspectorExample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-HeapInspectorExample.debug.xcconfig"; sourceTree = "<group>"; };
 		F46C8E09F9D6D83E5BB5E581C2C4680A /* Pods-HeapInspectorExample-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-HeapInspectorExample-acknowledgements.plist"; sourceTree = "<group>"; };
 		F4CB2D00F013329F574E3CE865BE1001 /* Pods-SwiftExample-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SwiftExample-dummy.m"; sourceTree = "<group>"; };
-		F5FD9D1D1372DD5F9883EC91E74B1580 /* HINSPDebugWindow.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPDebugWindow.h; path = src/HINSPDebugWindow.h; sourceTree = "<group>"; };
-		F7B5A3E074C6AEE63C4464EEA531F5FB /* HINSPRecordButton.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HINSPRecordButton.h; path = src/HINSPRecordButton.h; sourceTree = "<group>"; };
+		F7E838A321BAC21B7F4DD27783EE2674 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
 		FA1B6F2E5ADF118DC3BF425D32C918AA /* Pods-HeapInspectorExampleTests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-HeapInspectorExampleTests-acknowledgements.plist"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		566A17255147BF66C51A5252A73B0D37 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				49D46BA58ACE36FD96900F79F2F16A7D /* Foundation.framework in Frameworks */,
+				1605C215A72194FADF459CB8BC28660C /* UIKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		9FAD8FEDCD4F75A2555F1EB5DA2BD1CE /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				2CE9F8615E1B8B5C1F8073ED3F019C6D /* Foundation.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		AA4BAD6F9578503E32F8B6AC99EAD6F6 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				E1039DBF22EDDA0D330171A0E000D615 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -223,13 +232,21 @@
 			path = "Target Support Files/Pods-SwiftExampleTests";
 			sourceTree = "<group>";
 		};
-		1825BD3E1FF9DC073B9043F17FF5BEE5 /* no-arc */ = {
+		1628BF05B4CAFDCC3549A101F5A10A17 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				3BB9BD5470CABAF0669D6BC8C46A3886 /* NSObject+HeapInspector.h */,
-				CEC74E4AEB166C51299F6A245D3828CD /* NSObject+HeapInspector.m */,
+				1DE6440B6853131A80C53DDA34375AAB /* iOS */,
 			);
-			name = "no-arc";
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		1DE6440B6853131A80C53DDA34375AAB /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				8193349D819536E58C58A34C1B7DF545 /* Foundation.framework */,
+				ECF4CA3AF5536D14B4E015504E7AEEC0 /* UIKit.framework */,
+			);
+			name = iOS;
 			sourceTree = "<group>";
 		};
 		23EDB0E755C500E26A001470A1CF4E2A /* Pods-HeapInspectorExampleTests */ = {
@@ -249,16 +266,79 @@
 			path = "Target Support Files/Pods-HeapInspectorExampleTests";
 			sourceTree = "<group>";
 		};
-		48EA38CA47D0DA092CF1E3F2658DF0C7 /* Support Files */ = {
+		38E10F54BFAF9173EFE1A8873BDE73F1 /* Development Pods */ = {
 			isa = PBXGroup;
 			children = (
-				B73E6D215F4D72A018541C7EF70E8D39 /* HeapInspector.modulemap */,
-				4849B57B2FB26616748753C65BC74BF6 /* HeapInspector-dummy.m */,
-				0D95FB3CD3D937BA592B96F038B77395 /* HeapInspector-Info.plist */,
-				4971AD49791B0E2DE1EBB6BB0E58F3E4 /* HeapInspector-prefix.pch */,
-				9AAFAF5E93448D79B6EC4DC1F1395572 /* HeapInspector-umbrella.h */,
-				39DF92D05E53E590DFFB03C33A58C7F2 /* HeapInspector.debug.xcconfig */,
-				2E56AE9901D16746159D44E5D1966C16 /* HeapInspector.release.xcconfig */,
+				999D2374E470B49414AF2A52073D9F26 /* HeapInspector */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		74EACD1E18FD07E053C2D3B9D84330C9 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				5212D2755DCEF07A55A5566048E62A87 /* HeapInspector.podspec */,
+				50F4D9F4624BADE2BFFB012AA9989AEF /* LICENSE.md */,
+				F7E838A321BAC21B7F4DD27783EE2674 /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		8464FB7F92963660B7E4476C7AB5F700 /* include */ = {
+			isa = PBXGroup;
+			children = (
+				F2771C9FC8E4A85F3380F8CAD6EA49EA /* HeapInspector */,
+			);
+			name = include;
+			path = src/include;
+			sourceTree = "<group>";
+		};
+		999D2374E470B49414AF2A52073D9F26 /* HeapInspector */ = {
+			isa = PBXGroup;
+			children = (
+				B9B8C5D0B408474735D71D0E04AC2E16 /* HINSPClassDumpTableViewController.h */,
+				5D467BA99AA7E835CFC2F3A6CA18176C /* HINSPClassDumpTableViewController.m */,
+				7C5C7FE4F9BD2BBD26D7FF6A0FDAD9C7 /* HINSPDebug.m */,
+				5D282AD1829440BF51B0DDFD747E23FF /* HINSPDebugWindow.h */,
+				54FDEDA7AE96F1DF56864902ADFC1808 /* HINSPDebugWindow.m */,
+				BF84D923671A0E05C42FE97EB661A813 /* HINSPHeapStackDetailTableViewController.h */,
+				5A85335A4F71C1BE7E793B3B9E6265EF /* HINSPHeapStackDetailTableViewController.m */,
+				59934BBC705AA6F568C0A8DF661633ED /* HINSPHeapStackInspector.m */,
+				E07B46BCACA6DD1E14D57109F490D64A /* HINSPHeapStackTableViewController.h */,
+				5CBFC6FEEFDCF2A37EA22A1E25EB329A /* HINSPHeapStackTableViewController.m */,
+				79A61E3738CE1B38F8DDBC0C72744EE2 /* HINSPRecordButton.h */,
+				A5392A1EFBFA25779230754B2B404A40 /* HINSPRecordButton.m */,
+				A1FEDF2E88A3AD2E330D7404B14F4CF5 /* HINSPRecorder.c */,
+				A5ECA9289D233578A1055946068CB92B /* HINSPRecorder.h */,
+				8B2C96F52407299EC8CA3CE111507EA6 /* HINSPRefHistoryTableViewController.h */,
+				B034DC709DB7866DEFC5FF2FC7C0B33D /* HINSPRefHistoryTableViewController.m */,
+				460DA9AA37E5991694B757976CED887C /* HINSPResponderChainViewController.h */,
+				6014094A92C2A963C4AA275E70720469 /* HINSPResponderChainViewController.m */,
+				B202D7B4B699E6634A08F427EE24196A /* HINSPShowViewController.h */,
+				4F86BCD5847CC1627590A24652898E82 /* HINSPShowViewController.m */,
+				E5D5AF40997B481CF14B76AEDECC5B6C /* HINSPTableViewCell.h */,
+				486F49ABB745AACB8435BA3EA0A0C5C1 /* HINSPTableViewCell.m */,
+				769F4135EFF6E1B1615729F504BB7CC4 /* HINSPTableViewController.h */,
+				DD6EDD3B28734E6688A206CAC97E9AE3 /* HINSPTableViewController.m */,
+				3CF07807D83C0D312365659CB364C836 /* NSObject+HeapInspector.m */,
+				8464FB7F92963660B7E4476C7AB5F700 /* include */,
+				74EACD1E18FD07E053C2D3B9D84330C9 /* Pod */,
+				9ABA38677F3F96D4452AD4CC852D05DC /* Support Files */,
+			);
+			name = HeapInspector;
+			path = ../../..;
+			sourceTree = "<group>";
+		};
+		9ABA38677F3F96D4452AD4CC852D05DC /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				0A7B5136B03910A203D11FD9EACD4CCA /* HeapInspector.modulemap */,
+				BF8861E0E4388DD3A3D2A5A065A6DDB2 /* HeapInspector-dummy.m */,
+				ACBDDC9B90461611B61150BC67F8CE02 /* HeapInspector-Info.plist */,
+				C71CE31CBB56ED8743836FBF8427E772 /* HeapInspector-prefix.pch */,
+				2A5FC6827ED329468C5C741D11298E42 /* HeapInspector-umbrella.h */,
+				7A87CD212538D69EA3E5CB0EE5C12CB0 /* HeapInspector.debug.xcconfig */,
+				2A5FC0FBFA93C5C606F8E32DEB9C559F /* HeapInspector.release.xcconfig */,
 			);
 			name = "Support Files";
 			path = "Example/HeapInspectorExample/Pods/Target Support Files/HeapInspector";
@@ -274,24 +354,6 @@
 				19D0D1408F68400BBFA93AB3B72685B2 /* Pods-SwiftExampleTests */,
 			);
 			name = Products;
-			sourceTree = "<group>";
-		};
-		AD537A1DD934894E98AE3BD18241AC68 /* Pod */ = {
-			isa = PBXGroup;
-			children = (
-				ED250B06AA99A44F3C2A1BEF18BC1D65 /* HeapInspector.podspec */,
-				59470A6C46FA6399E6248CDA493B3C8A /* LICENSE.md */,
-				8E0E8C306495E4557E26A2544E0BD2F2 /* README.md */,
-			);
-			name = Pod;
-			sourceTree = "<group>";
-		};
-		B9C82009FADBD4E768DFF92F474E703D /* Development Pods */ = {
-			isa = PBXGroup;
-			children = (
-				E658AD68E86EEA3B9CEC9F2B3392BCDC /* HeapInspector */,
-			);
-			name = "Development Pods";
 			sourceTree = "<group>";
 		};
 		BC6C04A5219D5A3B82D50495F796A072 /* Pods-SwiftExample */ = {
@@ -314,19 +376,11 @@
 			isa = PBXGroup;
 			children = (
 				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
-				B9C82009FADBD4E768DFF92F474E703D /* Development Pods */,
-				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				38E10F54BFAF9173EFE1A8873BDE73F1 /* Development Pods */,
+				1628BF05B4CAFDCC3549A101F5A10A17 /* Frameworks */,
 				A1CF0E0F073C8D98081AE1FFA9FDA822 /* Products */,
 				F3511BE99AC5C187288593DA6A3186C3 /* Targets Support Files */,
 			);
-			sourceTree = "<group>";
-		};
-		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
-			);
-			name = Frameworks;
 			sourceTree = "<group>";
 		};
 		DF0DC4451A27A82EE465381A8D9B3E6B /* Pods-HeapInspectorExample */ = {
@@ -346,47 +400,16 @@
 			path = "Target Support Files/Pods-HeapInspectorExample";
 			sourceTree = "<group>";
 		};
-		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
+		F2771C9FC8E4A85F3380F8CAD6EA49EA /* HeapInspector */ = {
 			isa = PBXGroup;
 			children = (
-				384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */,
-			);
-			name = iOS;
-			sourceTree = "<group>";
-		};
-		E658AD68E86EEA3B9CEC9F2B3392BCDC /* HeapInspector */ = {
-			isa = PBXGroup;
-			children = (
-				34F672A78F1D849CF910A3666808FF44 /* HINSPClassDumpTableViewController.h */,
-				4A3CB0CFF7183857F1573B31F6119AF0 /* HINSPClassDumpTableViewController.m */,
-				D139E1ACB2F779EE34F278CE8B0974FF /* HINSPDebug.h */,
-				A243D94AFD25642F65375B5E984F4C33 /* HINSPDebug.m */,
-				F5FD9D1D1372DD5F9883EC91E74B1580 /* HINSPDebugWindow.h */,
-				588E8F8CD8B27C10B0E6B7C7563A5E62 /* HINSPDebugWindow.m */,
-				55F8A49021E1ADC5EAA6FD3F9844AD44 /* HINSPHeapStackDetailTableViewController.h */,
-				E690B6F30042CF42C46477B376B3507D /* HINSPHeapStackDetailTableViewController.m */,
-				D2EF4A706F48B1029BC3611BFDEAE788 /* HINSPHeapStackInspector.h */,
-				67BB827C14405AAE227F491160DC3F9B /* HINSPHeapStackInspector.m */,
-				B62447E65C340EFC44A8CD6CB4EA5A2D /* HINSPHeapStackTableViewController.h */,
-				0208CEDA5B47605483D2A6F39B8020C8 /* HINSPHeapStackTableViewController.m */,
-				F7B5A3E074C6AEE63C4464EEA531F5FB /* HINSPRecordButton.h */,
-				121C5AC9CBE6FB97F133FE29FD04C2FB /* HINSPRecordButton.m */,
-				CDA43529526072071F994DDA55E65AFE /* HINSPRefHistoryTableViewController.h */,
-				3AC14DE5DE86A97853020D32D9326380 /* HINSPRefHistoryTableViewController.m */,
-				E717715CAB1BD927FFBAC9E96CD7AA14 /* HINSPResponderChainViewController.h */,
-				DCBBB81C6BCFC4A386565E5F323605B4 /* HINSPResponderChainViewController.m */,
-				D68C00FAA2AC27B090B8BA7F4663DD1E /* HINSPShowViewController.h */,
-				192CDC1F63C90C06478F0D0D981A9F66 /* HINSPShowViewController.m */,
-				969F3489297FDA55F68A63BC9B015072 /* HINSPTableViewCell.h */,
-				8BA9BF87263999FFA4C9381993F00CA6 /* HINSPTableViewCell.m */,
-				4AF1223DA7C83102458B2F7D91E83FE3 /* HINSPTableViewController.h */,
-				E5C7DAC4915D53198B87C640632101D7 /* HINSPTableViewController.m */,
-				1825BD3E1FF9DC073B9043F17FF5BEE5 /* no-arc */,
-				AD537A1DD934894E98AE3BD18241AC68 /* Pod */,
-				48EA38CA47D0DA092CF1E3F2658DF0C7 /* Support Files */,
+				11D9172E17A291019087174C9529C58E /* HeapInspector.h */,
+				C40D8B2C93BB6678A876E5FA5AE1C81E /* HINSPDebug.h */,
+				7EFFBB781F161274B75E6FBD59B1A0ED /* HINSPHeapStackInspector.h */,
+				3812458C3ADA07F1519AF273DD16FD28 /* NSObject+HeapInspector.h */,
 			);
 			name = HeapInspector;
-			path = ../../..;
+			path = HeapInspector;
 			sourceTree = "<group>";
 		};
 		F3511BE99AC5C187288593DA6A3186C3 /* Targets Support Files */ = {
@@ -408,27 +431,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				2AEFFC52C8717D7DED7E16BA7D426652 /* Pods-HeapInspectorExample-umbrella.h in Headers */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		196E22BE390DE051F4A571585C8FE416 /* Headers */ = {
-			isa = PBXHeadersBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				2E2240FBF66D5F595C00C9ACAF7C3F62 /* HeapInspector-umbrella.h in Headers */,
-				89879AF1D6477325CD992CB231AC3423 /* HINSPClassDumpTableViewController.h in Headers */,
-				3CB5295ED0B8D41208E790F5B5E913A6 /* HINSPDebug.h in Headers */,
-				2A396C47A7C7D6AF7D68CB173AC25E76 /* HINSPDebugWindow.h in Headers */,
-				70E94ED6C11E198DA63BBBFB8AF542C3 /* HINSPHeapStackDetailTableViewController.h in Headers */,
-				6F851CDB34C79659D5C0D852826CCAF0 /* HINSPHeapStackInspector.h in Headers */,
-				D0AA56746307E514FD65CD55FDFC962E /* HINSPHeapStackTableViewController.h in Headers */,
-				3E47B72DC5A656997030B96B2D4C09AF /* HINSPRecordButton.h in Headers */,
-				0EFDA6657C730B7BCA55A36B8AA07246 /* HINSPRefHistoryTableViewController.h in Headers */,
-				E938884492C7FE5CD7EEE0B9D286F6AE /* HINSPResponderChainViewController.h in Headers */,
-				892ED75DAE13B350B6AEB4D4DD2CF06C /* HINSPShowViewController.h in Headers */,
-				55FDA0A24F0D035A2333A20A580EB947 /* HINSPTableViewCell.h in Headers */,
-				E646D01A1C97CC5E6CD3127F42D6B571 /* HINSPTableViewController.h in Headers */,
-				EA60933D3E3B6AD995E0698CBD9B59F7 /* NSObject+HeapInspector.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -456,6 +458,29 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		97E0CABFA699914730B27C15E1E2AF2A /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2EC4FC6349EE9A63A34177F3453154AC /* HeapInspector.h in Headers */,
+				2D636346E465566507E3CDA3B7D9E90B /* HeapInspector-umbrella.h in Headers */,
+				D6E6E8E43C73540B93F916CA5459027D /* HINSPClassDumpTableViewController.h in Headers */,
+				1704C53496F7C08C397849011E370767 /* HINSPDebug.h in Headers */,
+				20DB953AE32D10BB2C13523AD9CDADA5 /* HINSPDebugWindow.h in Headers */,
+				9B25AE32A56537AC83557E87918E3C0E /* HINSPHeapStackDetailTableViewController.h in Headers */,
+				B2E8C5958BB62796E0CBD168341B4740 /* HINSPHeapStackInspector.h in Headers */,
+				03D9CADCDBBD0BFB537F153B97A2EB4D /* HINSPHeapStackTableViewController.h in Headers */,
+				B4C99A67120E1366CF2F127D1D1B960C /* HINSPRecordButton.h in Headers */,
+				035A54087C3E858AFD8C68E9BA2180BC /* HINSPRecorder.h in Headers */,
+				1C5CBDC965E39571A52324BE10BA05BF /* HINSPRefHistoryTableViewController.h in Headers */,
+				8315D4B9229AF79762507168BB43135B /* HINSPResponderChainViewController.h in Headers */,
+				6BE587D150CCEEA3956B01D864B7A249 /* HINSPShowViewController.h in Headers */,
+				B9E0126ED4DF6C2A74077827E0E82234 /* HINSPTableViewCell.h in Headers */,
+				8ECF481F4098CF11F603F91DDBC38062 /* HINSPTableViewController.h in Headers */,
+				0FA379BB49981A386F4DB7B2B9652816 /* NSObject+HeapInspector.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
@@ -471,7 +496,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				370FDBB9142534B62AB9F7383C77EB52 /* PBXTargetDependency */,
+				8F976093250425BFB15B610942B46CBA /* PBXTargetDependency */,
 			);
 			name = "Pods-SwiftExample";
 			productName = Pods_SwiftExample;
@@ -490,7 +515,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				65C2D485F25B89C171D83118F92B9EF5 /* PBXTargetDependency */,
+				61BBACAC7624F3DD04BB07E1A7431810 /* PBXTargetDependency */,
 			);
 			name = "Pods-SwiftExampleTests";
 			productName = Pods_SwiftExampleTests;
@@ -499,12 +524,12 @@
 		};
 		9F32A1CD1E72077A7E1BFEAE51F3CF2A /* HeapInspector */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 81E80358ED6281D83CAB356159A01FC7 /* Build configuration list for PBXNativeTarget "HeapInspector" */;
+			buildConfigurationList = 87727218DADC2E1384B9B46745B9CE48 /* Build configuration list for PBXNativeTarget "HeapInspector" */;
 			buildPhases = (
-				196E22BE390DE051F4A571585C8FE416 /* Headers */,
-				7532BC81C5CBDEDB27BD7D1E9FE4E88C /* Sources */,
-				AA4BAD6F9578503E32F8B6AC99EAD6F6 /* Frameworks */,
-				30E0E47040CD7DC755E87531B1C96932 /* Resources */,
+				97E0CABFA699914730B27C15E1E2AF2A /* Headers */,
+				7F4A8759CE9035DB454A53B10215CB26 /* Sources */,
+				566A17255147BF66C51A5252A73B0D37 /* Frameworks */,
+				0F4A09B8AF7E71EDD016CF5953A3FD40 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -527,7 +552,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				DED14599EE553DE660A823A917AF5F74 /* PBXTargetDependency */,
+				A1B63D8E6E0CB43907AD8F6C80C9F951 /* PBXTargetDependency */,
 			);
 			name = "Pods-HeapInspectorExample";
 			productName = Pods_HeapInspectorExample;
@@ -546,7 +571,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				1946846C4DA59039A82C95725DBF07A6 /* PBXTargetDependency */,
+				D0E60D5D9ABA5658A115F87CFF1CAF81 /* PBXTargetDependency */,
 			);
 			name = "Pods-HeapInspectorExampleTests";
 			productName = Pods_HeapInspectorExampleTests;
@@ -587,14 +612,14 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		2E4F71093FE2931C524C5C8737ED7EBE /* Resources */ = {
+		0F4A09B8AF7E71EDD016CF5953A3FD40 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		30E0E47040CD7DC755E87531B1C96932 /* Resources */ = {
+		2E4F71093FE2931C524C5C8737ED7EBE /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -649,24 +674,25 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		7532BC81C5CBDEDB27BD7D1E9FE4E88C /* Sources */ = {
+		7F4A8759CE9035DB454A53B10215CB26 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				920106CF35020AF2BC9C6A78B3643EFB /* HeapInspector-dummy.m in Sources */,
-				A2AA60103257B0024987CE1FCDC7876D /* HINSPClassDumpTableViewController.m in Sources */,
-				7871BF2F1D362C52EF9380FE7EE18D7F /* HINSPDebug.m in Sources */,
-				0943F00861B8107BDD192B91A7A5283A /* HINSPDebugWindow.m in Sources */,
-				3EAB031DE1CD13ED432A67ECBB3203FF /* HINSPHeapStackDetailTableViewController.m in Sources */,
-				83846336CBE5D1DC2779CE1D5B7231FB /* HINSPHeapStackInspector.m in Sources */,
-				8B250713B27747CF754AAB241A1463AD /* HINSPHeapStackTableViewController.m in Sources */,
-				45B057F32B04BF43A0F723323003DF60 /* HINSPRecordButton.m in Sources */,
-				7D5954A6CC90D3627B5D8B1EDE2E08C8 /* HINSPRefHistoryTableViewController.m in Sources */,
-				BA518014DDE103C1DCFF60DB35503DB5 /* HINSPResponderChainViewController.m in Sources */,
-				52150DF784715A91C92E9E088C3D4AB3 /* HINSPShowViewController.m in Sources */,
-				3E392FBC8AF93290608BAA4BFAA71736 /* HINSPTableViewCell.m in Sources */,
-				748ACCBA26DB8B296A728061BC7A06D0 /* HINSPTableViewController.m in Sources */,
-				A839F2CE1198411A84A79281D62AA901 /* NSObject+HeapInspector.m in Sources */,
+				4FCA6AC34BB9125235F13C765902C1F1 /* HeapInspector-dummy.m in Sources */,
+				2D490B2831D789ABAE2B8B65AB999858 /* HINSPClassDumpTableViewController.m in Sources */,
+				4BEFB74F9D5124C11B54925DFA7CFF45 /* HINSPDebug.m in Sources */,
+				2F4386A28990A0E1065DAC78F057F987 /* HINSPDebugWindow.m in Sources */,
+				FFF1F92694CD9BAAFF97D0CDA33456DF /* HINSPHeapStackDetailTableViewController.m in Sources */,
+				9BA4D17C47CA7F6DA7C4AA2AEF539C20 /* HINSPHeapStackInspector.m in Sources */,
+				44063E93BECBE14362466A290EED0513 /* HINSPHeapStackTableViewController.m in Sources */,
+				C8ED977A879F5DDD19AD58241CC01571 /* HINSPRecordButton.m in Sources */,
+				7E6C43F76AF80BA9A3F4027EE27F27FA /* HINSPRecorder.c in Sources */,
+				B5B30F4C598E2BCAD14676FE02709D0E /* HINSPRefHistoryTableViewController.m in Sources */,
+				04B57C8F17A7E447CAB710CB9B03AA22 /* HINSPResponderChainViewController.m in Sources */,
+				1E1E0099B514C45CC2C3AA1EDA1E20D0 /* HINSPShowViewController.m in Sources */,
+				3C25478F2DC9261CFA5F46BBC69543F7 /* HINSPTableViewCell.m in Sources */,
+				D9B2FC96F36D92E34797ADD68FD4FFC4 /* HINSPTableViewController.m in Sources */,
+				3C6D752B3A4E3064567B59504E5737CF /* NSObject+HeapInspector.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -681,29 +707,29 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		1946846C4DA59039A82C95725DBF07A6 /* PBXTargetDependency */ = {
+		61BBACAC7624F3DD04BB07E1A7431810 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = HeapInspector;
 			target = 9F32A1CD1E72077A7E1BFEAE51F3CF2A /* HeapInspector */;
-			targetProxy = E79E2E49E2C0A81578E0724E6A7F3F40 /* PBXContainerItemProxy */;
+			targetProxy = 857C40DD8AEAF43CE99FBFF3D27812FB /* PBXContainerItemProxy */;
 		};
-		370FDBB9142534B62AB9F7383C77EB52 /* PBXTargetDependency */ = {
+		8F976093250425BFB15B610942B46CBA /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = HeapInspector;
 			target = 9F32A1CD1E72077A7E1BFEAE51F3CF2A /* HeapInspector */;
-			targetProxy = 73A2892F3A2B766F4FD04A39E37ACF35 /* PBXContainerItemProxy */;
+			targetProxy = D3A0F89711312CB384823FFF076E2619 /* PBXContainerItemProxy */;
 		};
-		65C2D485F25B89C171D83118F92B9EF5 /* PBXTargetDependency */ = {
+		A1B63D8E6E0CB43907AD8F6C80C9F951 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = HeapInspector;
 			target = 9F32A1CD1E72077A7E1BFEAE51F3CF2A /* HeapInspector */;
-			targetProxy = E445178DD5E145CA6FC6C2608DC49370 /* PBXContainerItemProxy */;
+			targetProxy = 451C60E258222B67ADBE4CC8C2596B2D /* PBXContainerItemProxy */;
 		};
-		DED14599EE553DE660A823A917AF5F74 /* PBXTargetDependency */ = {
+		D0E60D5D9ABA5658A115F87CFF1CAF81 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = HeapInspector;
 			target = 9F32A1CD1E72077A7E1BFEAE51F3CF2A /* HeapInspector */;
-			targetProxy = DB1A5404256C533C3107CB3BCC32BE79 /* PBXContainerItemProxy */;
+			targetProxy = F852C982EF6D89DDAD10958AFCCD53D1 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -774,43 +800,6 @@
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
-		};
-		36A3CA462B3C39CF8640E7E9D7A53831 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 2E56AE9901D16746159D44E5D1966C16 /* HeapInspector.release.xcconfig */;
-			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/HeapInspector/HeapInspector-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/HeapInspector/HeapInspector-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/HeapInspector/HeapInspector.modulemap";
-				PRODUCT_MODULE_NAME = HeapInspector;
-				PRODUCT_NAME = HeapInspector;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 3.0.1;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VALIDATE_PRODUCT = YES;
 				VERSIONING_SYSTEM = "apple-generic";
@@ -1092,9 +1081,9 @@
 			};
 			name = Release;
 		};
-		D4C374B137DD5652C1D92F818D89B1CC /* Debug */ = {
+		B63536D049AFD68B0FEBF59CF697667D /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 39DF92D05E53E590DFFB03C33A58C7F2 /* HeapInspector.debug.xcconfig */;
+			baseConfigurationReference = 7A87CD212538D69EA3E5CB0EE5C12CB0 /* HeapInspector.debug.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				CLANG_ENABLE_OBJC_WEAK = NO;
@@ -1121,12 +1110,49 @@
 				SKIP_INSTALL = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
 				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 3.0.1;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
 			name = Debug;
+		};
+		C9804CE0CB80CA4D0189DB1952141390 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2A5FC0FBFA93C5C606F8E32DEB9C559F /* HeapInspector.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/HeapInspector/HeapInspector-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/HeapInspector/HeapInspector-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/HeapInspector/HeapInspector.modulemap";
+				PRODUCT_MODULE_NAME = HeapInspector;
+				PRODUCT_NAME = HeapInspector;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
 		};
 		D5AFAC0E7DFB013618E186A648EB4B9D /* Release */ = {
 			isa = XCBuildConfiguration;
@@ -1240,11 +1266,11 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		81E80358ED6281D83CAB356159A01FC7 /* Build configuration list for PBXNativeTarget "HeapInspector" */ = {
+		87727218DADC2E1384B9B46745B9CE48 /* Build configuration list for PBXNativeTarget "HeapInspector" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				D4C374B137DD5652C1D92F818D89B1CC /* Debug */,
-				36A3CA462B3C39CF8640E7E9D7A53831 /* Release */,
+				B63536D049AFD68B0FEBF59CF697667D /* Debug */,
+				C9804CE0CB80CA4D0189DB1952141390 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

@@ -12,12 +12,8 @@ Pod::Spec.new do |s|
     :tag => s.version.to_s
   }
   s.ios.deployment_target = '15.0'
-  s.source_files = 'src/**.{h,m}'
-  non_arc_files = 'src/NSObject+HeapInspector.{h,m}'
-  s.exclude_files = non_arc_files
+  s.source_files = 'src/**/*.{h,m,c}'
+  s.public_header_files = 'src/include/HeapInspector/*.h'
+  s.frameworks = 'UIKit'
   s.requires_arc = true
-  s.subspec 'no-arc' do |sna|
-    sna.requires_arc = false
-    sna.source_files = non_arc_files
-  end
 end

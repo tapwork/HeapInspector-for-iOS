@@ -1,7 +1,5 @@
 PODS:
-  - HeapInspector (1.0.1):
-    - HeapInspector/no-arc (= 1.0.1)
-  - HeapInspector/no-arc (1.0.1)
+  - HeapInspector (1.0.1)
 
 DEPENDENCIES:
   - HeapInspector (from `../../HeapInspector.podspec`)
@@ -11,7 +9,7 @@ EXTERNAL SOURCES:
     :path: "../../HeapInspector.podspec"
 
 SPEC CHECKSUMS:
-  HeapInspector: 85fb6b224544bb90268359d8ca0c23fab2c6eadc
+  HeapInspector: a10cd5e0b26691ccb588f4e28459ca1792a18a1e
 
 PODFILE CHECKSUM: 5a25a2f0129fe0dfb75a210cbcdd3891eeccdd77
 

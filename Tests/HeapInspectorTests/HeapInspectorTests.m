@@ -7,12 +7,11 @@
 //
 
 #import <XCTest/XCTest.h>
+#import <objc/runtime.h>
 #import <HeapInspector/HINSPDebug.h>
 #import <HeapInspector/HINSPHeapStackInspector.h>
 #import <HeapInspector/NSObject+HeapInspector.h>
-#import "RMGalleryWrongViewCotroller.h"
-#import <HeapInspector/HINSPHeapStackInspector.h>
-#import <HeapInspector/HINSPDebug.h>
+#import <UIKit/UIKit.h>
 
 @interface HINSPDebug (TestOverridden)
 - (void)beginRecord;
@@ -22,6 +21,13 @@
 @end
 
 @implementation HINSPTestProbe
+@end
+
+// Stands for a class of the app, found by its prefix
+@interface RMTestViewController : UIViewController
+@end
+
+@implementation RMTestViewController
 @end
 
 @interface HeapInspectorTests : XCTestCase
@@ -69,7 +75,7 @@
 {
     [HINSPDebug addClassPrefixesToRecord:@[@"RM"]];
     [[HINSPDebug new] beginRecord];
-    self.controller = [[RMGalleryWrongViewCotroller alloc] init];
+    self.controller = [[RMTestViewController alloc] init];
     NSArray *recordedObjects = [[HINSPHeapStackInspector recordedHeap] allObjects];
     XCTAssertTrue(([recordedObjects count] == 1), @"Recorded objects must be one");
 }
@@ -78,7 +84,7 @@
 {
     [HINSPDebug addClassPrefixesToRecord:@[@"HINSPTestProbe", @"RM"]];
     [[HINSPDebug new] beginRecord];
-    self.controller = [[RMGalleryWrongViewCotroller alloc] init];
+    self.controller = [[RMTestViewController alloc] init];
     self.probe = [[HINSPTestProbe alloc] init];
     NSArray *recordedObjects = [[HINSPHeapStackInspector recordedHeap] allObjects];
     XCTAssertTrue(([recordedObjects count] == 2), @"Recorded objects must be 2");
@@ -89,7 +95,7 @@
     [HINSPDebug addClassPrefixesToRecord:@[@"RM"]];
     [[HINSPDebug new] beginRecord];
     [HINSPDebug addClassPrefixesToRecord:@[@"HINSPTestProbe"]];
-    self.controller = [[RMGalleryWrongViewCotroller alloc] init];
+    self.controller = [[RMTestViewController alloc] init];
     self.probe = [[HINSPTestProbe alloc] init];
     NSArray *recordedObjects = [[HINSPHeapStackInspector recordedHeap] allObjects];
     XCTAssertTrue(([recordedObjects count] == 2), @"Recorded objects must be 2");
@@ -162,8 +168,44 @@
     }
 }
 
+- (void)testLastFrameIsTheCaller
+{
+    [HINSPDebug addClassPrefixesToRecord:@[@"HINSPTestProbe"]];
+    [[HINSPDebug new] beginRecord];
+    [HINSPDebug recordBacktraces:YES];
+    HINSPTestProbe *probe = [[HINSPTestProbe alloc] init];
+    NSDictionary *entry = [[NSObject referenceHistoryForObject:probe] firstObject];
+    XCTAssertEqualObjects(entry[@"type"], @"alloc");
+    NSArray *types = [[NSObject referenceHistoryForObject:probe] valueForKey:@"type"];
+    XCTAssertEqual([[types filteredArrayUsingPredicate:[NSPredicate predicateWithFormat:@"SELF == 'alloc'"]] count], 1u,
+                   @"One entry per allocation: %@", types);
+    // Neither the recorder nor the Objective-C runtime, but the code that asked for the object
+    // Compared by address: an optimized build has no symbol names for its methods
+    uintptr_t frame = (uintptr_t)[entry[@"last_frame"] unsignedLongLongValue];
+    uintptr_t thisMethod = (uintptr_t)class_getMethodImplementation([self class], _cmd);
+    XCTAssertTrue(frame > thisMethod && frame < thisMethod + 4096,
+                  @"%@", [NSObject symbolForPointerValue:entry[@"last_frame"]]);
+}
+
+- (void)testProxiesAreNotRecorded
+{
+    XCTAssertTrue(canRecordObject([[HINSPTestProbe alloc] init]));
+    XCTAssertFalse(canRecordObject([NSProxy alloc]));
+    XCTAssertFalse(canRecordObject(nil));
+}
+
+- (void)testSymbolOfAnUnknownAddressIsNil
+{
+    XCTAssertNil([NSObject symbolForPointerValue:@1]);
+    XCTAssertNil([NSObject symbolForPointerValue:[NSValue valueWithPointer:(void *)1]]);
+    XCTAssertNotNil([NSObject symbolForPointerValue:[NSValue valueWithPointer:(void *)&NSLog]]);
+}
+
 - (void)testDebugWindowBelongsToAScene
 {
+    if ([UIApplication sharedApplication].connectedScenes.count == 0) {
+        XCTSkip(@"Needs a host app: the package's tests run without one");
+    }
     HINSPDebug *debug = [HINSPDebug new];
     UIWindow *window = [debug valueForKey:@"window"];
     XCTAssertNotNil(window);

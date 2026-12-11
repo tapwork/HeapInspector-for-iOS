@@ -19,14 +19,8 @@
   "platforms": {
     "ios": "15.0"
   },
-  "source_files": "src/**.{h,m}",
-  "exclude_files": "src/NSObject+HeapInspector.{h,m}",
-  "requires_arc": true,
-  "subspecs": [
-    {
-      "name": "no-arc",
-      "requires_arc": false,
-      "source_files": "src/NSObject+HeapInspector.{h,m}"
-    }
-  ]
+  "source_files": "src/**/*.{h,m,c}",
+  "public_header_files": "src/include/HeapInspector/*.h",
+  "frameworks": "UIKit",
+  "requires_arc": true
 }

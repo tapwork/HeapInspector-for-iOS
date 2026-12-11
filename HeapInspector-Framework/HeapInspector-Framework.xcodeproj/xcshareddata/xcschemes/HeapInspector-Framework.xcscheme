@@ -15,7 +15,7 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "DAF6DE3C1E38B10200AC53B9"
-               BuildableName = "HeapInspector-Framework.framework"
+               BuildableName = "HeapInspector.framework"
                BlueprintName = "HeapInspector-Framework"
                ReferencedContainer = "container:HeapInspector-Framework.xcodeproj">
             </BuildableReference>
@@ -46,7 +46,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "DAF6DE3C1E38B10200AC53B9"
-            BuildableName = "HeapInspector-Framework.framework"
+            BuildableName = "HeapInspector.framework"
             BlueprintName = "HeapInspector-Framework"
             ReferencedContainer = "container:HeapInspector-Framework.xcodeproj">
          </BuildableReference>
@@ -64,7 +64,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "DAF6DE3C1E38B10200AC53B9"
-            BuildableName = "HeapInspector-Framework.framework"
+            BuildableName = "HeapInspector.framework"
             BlueprintName = "HeapInspector-Framework"
             ReferencedContainer = "container:HeapInspector-Framework.xcodeproj">
          </BuildableReference>

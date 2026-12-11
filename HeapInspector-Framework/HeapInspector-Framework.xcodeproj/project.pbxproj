@@ -7,48 +7,39 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		DAF6DE421E38B10200AC53B9 /* HeapInspector-Framework.h in Headers */ = {isa = PBXBuildFile; fileRef = DAF6DE401E38B10200AC53B9 /* HeapInspector-Framework.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		DAF6DE621E38B11500AC53B9 /* HINSPClassDumpTableViewController.h in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE481E38B11500AC53B9 /* HINSPClassDumpTableViewController.h */; };
+		DAF6DE421E38B10200AC53B9 /* HeapInspector.h in Headers */ = {isa = PBXBuildFile; fileRef = DAF6DE401E38B10200AC53B9 /* HeapInspector.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		DAF6DE631E38B11500AC53B9 /* HINSPClassDumpTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE491E38B11500AC53B9 /* HINSPClassDumpTableViewController.m */; };
-		DAF6DE641E38B11500AC53B9 /* HINSPDebug.h in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE4A1E38B11500AC53B9 /* HINSPDebug.h */; };
+		DAF6DE641E38B11500AC53B9 /* HINSPDebug.h in Headers */ = {isa = PBXBuildFile; fileRef = DAF6DE4A1E38B11500AC53B9 /* HINSPDebug.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		DAF6DE651E38B11500AC53B9 /* HINSPDebug.m in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE4B1E38B11500AC53B9 /* HINSPDebug.m */; };
-		DAF6DE661E38B11500AC53B9 /* HINSPDebugWindow.h in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE4C1E38B11500AC53B9 /* HINSPDebugWindow.h */; };
 		DAF6DE671E38B11500AC53B9 /* HINSPDebugWindow.m in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE4D1E38B11500AC53B9 /* HINSPDebugWindow.m */; };
-		DAF6DE681E38B11500AC53B9 /* HINSPHeapStackDetailTableViewController.h in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE4E1E38B11500AC53B9 /* HINSPHeapStackDetailTableViewController.h */; };
 		DAF6DE691E38B11500AC53B9 /* HINSPHeapStackDetailTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE4F1E38B11500AC53B9 /* HINSPHeapStackDetailTableViewController.m */; };
-		DAF6DE6A1E38B11500AC53B9 /* HINSPHeapStackInspector.h in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE501E38B11500AC53B9 /* HINSPHeapStackInspector.h */; };
+		DAF6DE6A1E38B11500AC53B9 /* HINSPHeapStackInspector.h in Headers */ = {isa = PBXBuildFile; fileRef = DAF6DE501E38B11500AC53B9 /* HINSPHeapStackInspector.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		DAF6DE6B1E38B11500AC53B9 /* HINSPHeapStackInspector.m in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE511E38B11500AC53B9 /* HINSPHeapStackInspector.m */; };
-		DAF6DE6C1E38B11500AC53B9 /* HINSPHeapStackTableViewController.h in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE521E38B11500AC53B9 /* HINSPHeapStackTableViewController.h */; };
 		DAF6DE6D1E38B11500AC53B9 /* HINSPHeapStackTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE531E38B11500AC53B9 /* HINSPHeapStackTableViewController.m */; };
-		DAF6DE6E1E38B11500AC53B9 /* HINSPRecordButton.h in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE541E38B11500AC53B9 /* HINSPRecordButton.h */; };
 		DAF6DE6F1E38B11500AC53B9 /* HINSPRecordButton.m in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE551E38B11500AC53B9 /* HINSPRecordButton.m */; };
-		DAF6DE701E38B11500AC53B9 /* HINSPRefHistoryTableViewController.h in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE561E38B11500AC53B9 /* HINSPRefHistoryTableViewController.h */; };
 		DAF6DE711E38B11500AC53B9 /* HINSPRefHistoryTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE571E38B11500AC53B9 /* HINSPRefHistoryTableViewController.m */; };
-		DAF6DE721E38B11500AC53B9 /* HINSPResponderChainViewController.h in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE581E38B11500AC53B9 /* HINSPResponderChainViewController.h */; };
 		DAF6DE731E38B11500AC53B9 /* HINSPResponderChainViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE591E38B11500AC53B9 /* HINSPResponderChainViewController.m */; };
-		DAF6DE741E38B11500AC53B9 /* HINSPShowViewController.h in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE5A1E38B11500AC53B9 /* HINSPShowViewController.h */; };
 		DAF6DE751E38B11500AC53B9 /* HINSPShowViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE5B1E38B11500AC53B9 /* HINSPShowViewController.m */; };
-		DAF6DE761E38B11500AC53B9 /* HINSPTableViewCell.h in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE5C1E38B11500AC53B9 /* HINSPTableViewCell.h */; };
 		DAF6DE771E38B11500AC53B9 /* HINSPTableViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE5D1E38B11500AC53B9 /* HINSPTableViewCell.m */; };
-		DAF6DE781E38B11500AC53B9 /* HINSPTableViewController.h in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE5E1E38B11500AC53B9 /* HINSPTableViewController.h */; };
 		DAF6DE791E38B11500AC53B9 /* HINSPTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE5F1E38B11500AC53B9 /* HINSPTableViewController.m */; };
-		DAF6DE7A1E38B11500AC53B9 /* NSObject+HeapInspector.h in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE601E38B11500AC53B9 /* NSObject+HeapInspector.h */; };
-		DAF6DE7B1E38B11500AC53B9 /* NSObject+HeapInspector.m in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE611E38B11500AC53B9 /* NSObject+HeapInspector.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		DAF6DE7A1E38B11500AC53B9 /* NSObject+HeapInspector.h in Headers */ = {isa = PBXBuildFile; fileRef = DAF6DE601E38B11500AC53B9 /* NSObject+HeapInspector.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DAF6DE7B1E38B11500AC53B9 /* NSObject+HeapInspector.m in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE611E38B11500AC53B9 /* NSObject+HeapInspector.m */; };
+		DAF6DE811E38B11500AC53B9 /* HINSPRecorder.c in Sources */ = {isa = PBXBuildFile; fileRef = DAF6DE801E38B11500AC53B9 /* HINSPRecorder.c */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		DAF6DE3D1E38B10200AC53B9 /* HeapInspector-Framework.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = "HeapInspector-Framework.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
-		DAF6DE401E38B10200AC53B9 /* HeapInspector-Framework.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "HeapInspector-Framework.h"; sourceTree = "<group>"; };
+		DAF6DE3D1E38B10200AC53B9 /* HeapInspector.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = HeapInspector.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		DAF6DE401E38B10200AC53B9 /* HeapInspector.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = HeapInspector.h; path = ../../src/include/HeapInspector/HeapInspector.h; sourceTree = "<group>"; };
 		DAF6DE411E38B10200AC53B9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		DAF6DE481E38B11500AC53B9 /* HINSPClassDumpTableViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = HINSPClassDumpTableViewController.h; path = ../../src/HINSPClassDumpTableViewController.h; sourceTree = "<group>"; };
 		DAF6DE491E38B11500AC53B9 /* HINSPClassDumpTableViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = HINSPClassDumpTableViewController.m; path = ../../src/HINSPClassDumpTableViewController.m; sourceTree = "<group>"; };
-		DAF6DE4A1E38B11500AC53B9 /* HINSPDebug.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = HINSPDebug.h; path = ../../src/HINSPDebug.h; sourceTree = "<group>"; };
+		DAF6DE4A1E38B11500AC53B9 /* HINSPDebug.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = HINSPDebug.h; path = ../../src/include/HeapInspector/HINSPDebug.h; sourceTree = "<group>"; };
 		DAF6DE4B1E38B11500AC53B9 /* HINSPDebug.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = HINSPDebug.m; path = ../../src/HINSPDebug.m; sourceTree = "<group>"; };
 		DAF6DE4C1E38B11500AC53B9 /* HINSPDebugWindow.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = HINSPDebugWindow.h; path = ../../src/HINSPDebugWindow.h; sourceTree = "<group>"; };
 		DAF6DE4D1E38B11500AC53B9 /* HINSPDebugWindow.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = HINSPDebugWindow.m; path = ../../src/HINSPDebugWindow.m; sourceTree = "<group>"; };
 		DAF6DE4E1E38B11500AC53B9 /* HINSPHeapStackDetailTableViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = HINSPHeapStackDetailTableViewController.h; path = ../../src/HINSPHeapStackDetailTableViewController.h; sourceTree = "<group>"; };
 		DAF6DE4F1E38B11500AC53B9 /* HINSPHeapStackDetailTableViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = HINSPHeapStackDetailTableViewController.m; path = ../../src/HINSPHeapStackDetailTableViewController.m; sourceTree = "<group>"; };
-		DAF6DE501E38B11500AC53B9 /* HINSPHeapStackInspector.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = HINSPHeapStackInspector.h; path = ../../src/HINSPHeapStackInspector.h; sourceTree = "<group>"; };
+		DAF6DE501E38B11500AC53B9 /* HINSPHeapStackInspector.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = HINSPHeapStackInspector.h; path = ../../src/include/HeapInspector/HINSPHeapStackInspector.h; sourceTree = "<group>"; };
 		DAF6DE511E38B11500AC53B9 /* HINSPHeapStackInspector.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = HINSPHeapStackInspector.m; path = ../../src/HINSPHeapStackInspector.m; sourceTree = "<group>"; };
 		DAF6DE521E38B11500AC53B9 /* HINSPHeapStackTableViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = HINSPHeapStackTableViewController.h; path = ../../src/HINSPHeapStackTableViewController.h; sourceTree = "<group>"; };
 		DAF6DE531E38B11500AC53B9 /* HINSPHeapStackTableViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = HINSPHeapStackTableViewController.m; path = ../../src/HINSPHeapStackTableViewController.m; sourceTree = "<group>"; };
@@ -64,8 +55,10 @@
 		DAF6DE5D1E38B11500AC53B9 /* HINSPTableViewCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = HINSPTableViewCell.m; path = ../../src/HINSPTableViewCell.m; sourceTree = "<group>"; };
 		DAF6DE5E1E38B11500AC53B9 /* HINSPTableViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = HINSPTableViewController.h; path = ../../src/HINSPTableViewController.h; sourceTree = "<group>"; };
 		DAF6DE5F1E38B11500AC53B9 /* HINSPTableViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = HINSPTableViewController.m; path = ../../src/HINSPTableViewController.m; sourceTree = "<group>"; };
-		DAF6DE601E38B11500AC53B9 /* NSObject+HeapInspector.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "NSObject+HeapInspector.h"; path = "../../src/NSObject+HeapInspector.h"; sourceTree = "<group>"; };
+		DAF6DE601E38B11500AC53B9 /* NSObject+HeapInspector.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "NSObject+HeapInspector.h"; path = "../../src/include/HeapInspector/NSObject+HeapInspector.h"; sourceTree = "<group>"; };
 		DAF6DE611E38B11500AC53B9 /* NSObject+HeapInspector.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "NSObject+HeapInspector.m"; path = "../../src/NSObject+HeapInspector.m"; sourceTree = "<group>"; };
+		DAF6DE801E38B11500AC53B9 /* HINSPRecorder.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = HINSPRecorder.c; path = ../../src/HINSPRecorder.c; sourceTree = "<group>"; };
+		DAF6DE821E38B11500AC53B9 /* HINSPRecorder.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = HINSPRecorder.h; path = ../../src/HINSPRecorder.h; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -90,7 +83,7 @@
 		DAF6DE3E1E38B10200AC53B9 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				DAF6DE3D1E38B10200AC53B9 /* HeapInspector-Framework.framework */,
+				DAF6DE3D1E38B10200AC53B9 /* HeapInspector.framework */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -122,9 +115,11 @@
 				DAF6DE5D1E38B11500AC53B9 /* HINSPTableViewCell.m */,
 				DAF6DE5E1E38B11500AC53B9 /* HINSPTableViewController.h */,
 				DAF6DE5F1E38B11500AC53B9 /* HINSPTableViewController.m */,
+				DAF6DE821E38B11500AC53B9 /* HINSPRecorder.h */,
+				DAF6DE801E38B11500AC53B9 /* HINSPRecorder.c */,
 				DAF6DE601E38B11500AC53B9 /* NSObject+HeapInspector.h */,
 				DAF6DE611E38B11500AC53B9 /* NSObject+HeapInspector.m */,
-				DAF6DE401E38B10200AC53B9 /* HeapInspector-Framework.h */,
+				DAF6DE401E38B10200AC53B9 /* HeapInspector.h */,
 				DAF6DE411E38B10200AC53B9 /* Info.plist */,
 			);
 			path = "HeapInspector-Framework";
@@ -137,7 +132,10 @@
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				DAF6DE421E38B10200AC53B9 /* HeapInspector-Framework.h in Headers */,
+				DAF6DE421E38B10200AC53B9 /* HeapInspector.h in Headers */,
+				DAF6DE641E38B11500AC53B9 /* HINSPDebug.h in Headers */,
+				DAF6DE6A1E38B11500AC53B9 /* HINSPHeapStackInspector.h in Headers */,
+				DAF6DE7A1E38B11500AC53B9 /* NSObject+HeapInspector.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -159,7 +157,7 @@
 			);
 			name = "HeapInspector-Framework";
 			productName = "HeapInspector-Framework";
-			productReference = DAF6DE3D1E38B10200AC53B9 /* HeapInspector-Framework.framework */;
+			productReference = DAF6DE3D1E38B10200AC53B9 /* HeapInspector.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 /* End PBXNativeTarget section */
@@ -209,32 +207,20 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				DAF6DE621E38B11500AC53B9 /* HINSPClassDumpTableViewController.h in Sources */,
 				DAF6DE631E38B11500AC53B9 /* HINSPClassDumpTableViewController.m in Sources */,
-				DAF6DE641E38B11500AC53B9 /* HINSPDebug.h in Sources */,
 				DAF6DE651E38B11500AC53B9 /* HINSPDebug.m in Sources */,
-				DAF6DE661E38B11500AC53B9 /* HINSPDebugWindow.h in Sources */,
 				DAF6DE671E38B11500AC53B9 /* HINSPDebugWindow.m in Sources */,
-				DAF6DE681E38B11500AC53B9 /* HINSPHeapStackDetailTableViewController.h in Sources */,
 				DAF6DE691E38B11500AC53B9 /* HINSPHeapStackDetailTableViewController.m in Sources */,
-				DAF6DE6A1E38B11500AC53B9 /* HINSPHeapStackInspector.h in Sources */,
 				DAF6DE6B1E38B11500AC53B9 /* HINSPHeapStackInspector.m in Sources */,
-				DAF6DE6C1E38B11500AC53B9 /* HINSPHeapStackTableViewController.h in Sources */,
 				DAF6DE6D1E38B11500AC53B9 /* HINSPHeapStackTableViewController.m in Sources */,
-				DAF6DE6E1E38B11500AC53B9 /* HINSPRecordButton.h in Sources */,
 				DAF6DE6F1E38B11500AC53B9 /* HINSPRecordButton.m in Sources */,
-				DAF6DE701E38B11500AC53B9 /* HINSPRefHistoryTableViewController.h in Sources */,
 				DAF6DE711E38B11500AC53B9 /* HINSPRefHistoryTableViewController.m in Sources */,
-				DAF6DE721E38B11500AC53B9 /* HINSPResponderChainViewController.h in Sources */,
 				DAF6DE731E38B11500AC53B9 /* HINSPResponderChainViewController.m in Sources */,
-				DAF6DE741E38B11500AC53B9 /* HINSPShowViewController.h in Sources */,
 				DAF6DE751E38B11500AC53B9 /* HINSPShowViewController.m in Sources */,
-				DAF6DE761E38B11500AC53B9 /* HINSPTableViewCell.h in Sources */,
 				DAF6DE771E38B11500AC53B9 /* HINSPTableViewCell.m in Sources */,
-				DAF6DE781E38B11500AC53B9 /* HINSPTableViewController.h in Sources */,
 				DAF6DE791E38B11500AC53B9 /* HINSPTableViewController.m in Sources */,
-				DAF6DE7A1E38B11500AC53B9 /* NSObject+HeapInspector.h in Sources */,
 				DAF6DE7B1E38B11500AC53B9 /* NSObject+HeapInspector.m in Sources */,
+				DAF6DE811E38B11500AC53B9 /* HINSPRecorder.c in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -352,7 +338,7 @@
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = "de.tapwork.HeapInspector-Framework";
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = HeapInspector;
 				SKIP_INSTALL = YES;
 				SWIFT_VERSION = 3.0;
 			};
@@ -370,7 +356,7 @@
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = "de.tapwork.HeapInspector-Framework";
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = HeapInspector;
 				SKIP_INSTALL = YES;
 				SWIFT_VERSION = 3.0;
 			};

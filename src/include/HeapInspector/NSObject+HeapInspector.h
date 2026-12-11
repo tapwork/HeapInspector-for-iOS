@@ -7,7 +7,13 @@
 
 #import <Foundation/Foundation.h>
 
+#ifdef __cplusplus
+extern "C" {
+#endif
 extern bool canRecordObject(id obj);
+#ifdef __cplusplus
+}
+#endif
 
 @interface NSObject (HeapInspector)
 
@@ -18,7 +24,8 @@ extern bool canRecordObject(id obj);
 + (void)endSnapshot;
 + (BOOL)isSnapshotRecording;
 + (void)resumeSnapshot;
-+ (NSArray *)referenceHistoryForObject:(id)obj;
+/// Only the address of the object is used, it is not retained.
++ (NSArray *)referenceHistoryForObject:(__unsafe_unretained id)obj;
 + (NSString *)symbolForPointerValue:(NSValue *)pointerValue;
 + (void)startSwizzle;
 

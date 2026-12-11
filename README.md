@@ -42,6 +42,25 @@ Since ARC has been introduced we don't need to manage the `retain` & `release` a
 And that's why we introduced HeapInspector to find those issues.
 
 # Installation
+HeapInspector needs iOS 15 or newer.
+
+### Swift Package Manager
+In Xcode choose *File > Add Package Dependencies…* and enter
+
+```
+https://github.com/tapwork/HeapInspector-for-iOS
+```
+
+or add it to your `Package.swift`:
+
+```swift
+dependencies: [
+    .package(url: "https://github.com/tapwork/HeapInspector-for-iOS", branch: "master")
+]
+```
+
+and add the product `HeapInspector` to your target.
+
 ### CocoaPods
 HeapInspector runs with Objective-C and Swift via CocoaPods
 Just add the HeapInspector to your `Podfile`.
@@ -60,9 +79,7 @@ github "tapwork/HeapInspector-for-iOS"
 
 ### Manual 
 Download the repository into your project via git or just as zip.
-Drag it the `HeapInspector` folder into your Xcode project. See following image.
-
-Disable ARC for `NSObject+HeapInspector.m` by adding `-fno-objc-arc` to Xcode's Build Phases -> Compile Source. See example images here: [Drag](README_Xtras/drag.png) and [disable ARC](README_Xtras/no_arc.png)
+Drag the `src` folder into your Xcode project. No compiler flags are needed.
 
 # How to use it
 
