@@ -12,6 +12,7 @@
 #import <objc/objc.h>
 #import <objc/runtime.h>
 #import "HINSPHeapStackInspector.h"
+#import "HINSPRecorder.h"
 #import "HINSPHeapStackTableViewController.h"
 
 static HINSPDebug *twDebug = nil;
@@ -29,6 +30,7 @@ static HINSPDebug *twDebug = nil;
 {
     self = [super init];
     if (self) {
+        HINSPLinkObjectCategory();
         [NSObject startSwizzle];
         [[self class] recordBacktraces:YES];
 

@@ -85,7 +85,9 @@ bool HINSPRecorderCanRecordObject(const void *object)
     return canRecord;
 }
 
-// The name this function had in the public header before
+// The name this function had in the public header before.
+// Kept by the linker for those who only reach it through an app, like hosted tests.
+__attribute__((used))
 bool canRecordObject(id obj)
 {
     return HINSPRecorderCanRecordObject(obj);

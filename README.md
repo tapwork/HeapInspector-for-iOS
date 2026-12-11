@@ -1,10 +1,7 @@
 # HeapInspector
 ## Find memory issues & leaks in your iOS app
-[![Build Status](https://api.travis-ci.org/tapwork/HeapInspector-for-iOS.svg?style=flat)](https://travis-ci.org/tapwork/HeapInspector-for-iOS)
-[![CocoaPods Version](http://img.shields.io/cocoapods/v/HeapInspector.svg?style=flat)](https://github.com/tapwork/HeapInspector-for-iOS/blob/master/HeapInspector.podspec)
-[![](http://img.shields.io/cocoapods/l/HeapInspector.svg?style=flat)](https://github.com/tapwork/HeapInspector-for-iOS/blob/master/LICENSE.md)
-[![CocoaPods Platform](http://img.shields.io/cocoapods/p/HeapInspector.svg?style=flat)]()
-[![Carthage Compatible](https://img.shields.io/badge/Carthage-compatible-4BC51D.svg?style=flat)](https://github.com/Carthage/Carthage)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg?style=flat)](https://github.com/tapwork/HeapInspector-for-iOS/blob/master/LICENSE.md)
+[![Swift Package Manager](https://img.shields.io/badge/SwiftPM-compatible-4BC51D.svg?style=flat)](https://swift.org/package-manager)
 [![Twitter](https://img.shields.io/badge/twitter-@cmenschel-blue.svg?style=flat)](http://twitter.com/cmenschel)
 
 HeapInspector is a debug tool that **monitors the memory heap** with backtrace recording in your iOS app. You can discover memory leaks, no longer used objects, abandoned memory and more issues directly on your device without ever starting Instruments.
@@ -60,22 +57,6 @@ dependencies: [
 ```
 
 and add the product `HeapInspector` to your target.
-
-### CocoaPods
-HeapInspector runs with Objective-C and Swift via CocoaPods
-Just add the HeapInspector to your `Podfile`.
-```
-pod "HeapInspector"
-```
-and run `pod install` afterwards.
-
-### Carthage 
-You can use [Carthage](https://github.com/Carthage/Carthage). 
-Specify in Cartfile:
-
-```ruby
-github "tapwork/HeapInspector-for-iOS"
-```
 
 ### Manual 
 Download the repository into your project via git or just as zip.
@@ -145,6 +126,13 @@ HeapInspector comes with an example project. There you will see a lot of mistake
 * `strong` delegate properties
 * `NSTimer` that is not being invalidated properly
 *  Holding objects longer than needed. `strong` property for the `UIViewController` that is pushed onto the `UINavigationController` stack
+
+# Tests
+The package's tests run in a simulator:
+```
+xcodebuild -scheme HeapInspector -destination 'platform=iOS Simulator,name=iPhone 17 Pro' test
+```
+The example app in `Example/HeapInspectorExample` uses the package from this folder and runs the same tests inside an app, which adds the one for the debug window.
 
 # References, Inspirations & Thanks
 * [FLEX](https://github.com/flipboard/flex) by [Ryan Olson](https://twitter.com/ryanolsonk)

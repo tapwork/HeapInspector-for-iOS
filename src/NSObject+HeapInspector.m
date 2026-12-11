@@ -9,6 +9,10 @@
 #import "HINSPRecorder.h"
 #include <dlfcn.h>
 
+void HINSPLinkObjectCategory(void)
+{
+}
+
 @implementation NSObject (HeapInspector)
 
 + (NSCache *)hinsp_symbolCache

@@ -41,6 +41,11 @@ bool HINSPRecorderCanRecordObject(const void *object);
 /// and "all_frames" (CFArray of CFNumber).
 CFArrayRef HINSPRecorderCopyHistory(const void *object) CF_RETURNS_RETAINED;
 
+/// Defined next to the NSObject (HeapInspector) category. A static library only brings along
+/// the object files something refers to, and messages to a category refer to nothing:
+/// calling this makes sure the category is linked.
+void HINSPLinkObjectCategory(void);
+
 CF_EXTERN_C_END
 
 #endif
